@@ -4,7 +4,7 @@ Aventura de plataforma em pixel art no sertão fantástico. Severino sai atrás 
 
 **[Site do jogo](https://dalysoncarv.github.io/cangaco/)** · **[Baixar para Windows](https://github.com/dalysoncarv/cangaco/releases/latest/download/Cangaco_Windows.zip)**
 
-![Tela de título](documentos/imagens/titulo.png)
+![Cangaço](documentos/imagens/capa.png)
 
 - **20 fases**, da Laje das Cabras ao sertão verde, com história completa e final
 - **6 chefes**: Coronel de Ferro, Chefe do Deserto, Mandacaru-Rei, Sebastião do Bigode Grosso, Santa da Serra e o Senhor do Deserto

@@ -1,4 +1,4 @@
-# Gera a arte da v6. Uso: powershell -ExecutionPolicy Bypass -File ferramentas\arte_v6.ps1 [fundos|bonecos|rapto_fundos|rapto_bonecos|final_fundos|final_bonecos|tudo]
+﻿# Gera a arte da v6. Uso: powershell -ExecutionPolicy Bypass -File ferramentas\arte_v6.ps1 [fundos|bonecos|rapto_fundos|rapto_bonecos|final_fundos|final_bonecos|steam|tudo]
 param([string]$O = 'tudo')
 $r = Split-Path $PSScriptRoot; $j = "$r\jogo"
 $ErrorActionPreference = "Stop"
@@ -9,3 +9,4 @@ if ($O -in 'rapto_fundos', 'tudo') { [Fundos]::Rapto("$j\cenarios", "$j\interfac
 if ($O -in 'rapto_bonecos', 'tudo') { [Bonecos]::Rapto($j) }
 if ($O -in 'final_fundos', 'tudo') { [Fundos]::Final("$j\cenarios", "$j\interfaces\mapa") }
 if ($O -in 'final_bonecos', 'tudo') { [Bonecos]::Final($j) }
+if ($O -eq 'steam') { [Cartaz]::Tudo($r, "$(Split-Path $r)\Arte_Steam") }   # artes da biblioteca da Steam

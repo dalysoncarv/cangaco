@@ -1,0 +1,43 @@
+# 01D · Varal de Notícias — salto entre paredes de taipa, argola no alto, folheto no arame, Dona Celina
+id 01D
+nome Varal de Notícias
+tam 64 34
+musica vento_na_lata
+ambiente vento_sertao
+tom #ecc9bd
+entrada inicio 1.4 30 1
+entrada volta 61.4 15 -1
+saida esquerda 01C volta
+saida direita 02A inicio
+b 0 30 64 4
+t 22 20 4 10
+t 15 14 3 11
+p 18 28 4
+b 26 30 10 4
+p 26 28 3
+p 30 26 3
+p 26 24 3
+p 30 22 3
+b 36 17 12 17
+b 48 15 16 19
+e argola 32 15.6
+deco cerca 3 30
+deco mandacaru_a 7 30
+deco arbusto 10 30 vento=1
+deco casa_b 12.4 30
+e dica 19.6 30 acoes=pular texto=~encoste_na_taipa_e_pule_de_uma_parede_à_outra largura=6
+deco pedra 28.6 30
+deco potes 33 30
+e fita 24 20 comprimento=16 haste=26
+e dica 24 20 acoes=lenco texto=~a_argola_leva_ao_alto largura=5
+deco varal 41.6 17
+deco arame 45.4 17
+e examinavel 41.6 17 evento=folheto condicao=!folheto icone=icones/folheto rotulo=LER altura=30
+deco palma 38 17
+deco mandacaru_b 50 15
+deco potes 52.6 15
+deco juazeiro 57.8 15 vento=1.4
+e npc 55 15 quem=celina de=53 ate=57 vira=-1
+deco placa 61 15
+deco arbusto 59.6 15 vento=1
+e bicho 5 30 especie=cabra de=3 ate=11

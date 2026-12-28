@@ -1,0 +1,137 @@
+[gd_scene format=4]
+
+[ext_resource type="Script" path="res://cenarios/sala.gd" id="1_dvkpn"]
+[ext_resource type="Texture2D" path="res://cenarios/objetos/fardo.png" id="2_5koo3"]
+[ext_resource type="Script" path="res://cenarios/entidades/decoracao.gd" id="3_nn20q"]
+[ext_resource type="Texture2D" path="res://cenarios/objetos/caixote.png" id="4_lgu3b"]
+[ext_resource type="TileSet" path="res://cenarios/tilesets/trem.tres" id="5_0upt8"]
+[ext_resource type="Material" path="res://cenarios/shaders/terreno.tres" id="6_k6s2n"]
+[ext_resource type="Script" path="res://cenarios/entidades/trilho.gd" id="7_3jtnt"]
+[ext_resource type="Script" path="res://cenarios/entidades/vagao.gd" id="8_ofhh1"]
+[ext_resource type="Script" path="res://personagens/vilao.gd" id="9_2u5h8"]
+[ext_resource type="Script" path="res://cenarios/entidades/descanso.gd" id="10_1e1k6"]
+[ext_resource type="Script" path="res://cenarios/entidades/arena.gd" id="11_iyjqg"]
+
+[node name="Sala13B" type="Node2D" unique_id=1544475571]
+script = ExtResource("1_dvkpn")
+id = "13B"
+titulo = "Vagão do Bigode"
+tamanho = Vector2i(90, 23)
+musica = "fase13"
+ambiente = "vento_sertao"
+tom = Color(1, 0.98039216, 0.9411765, 1)
+entradas = {
+"inicio": [25.6, 224.0, 1],
+"vela": [464.0, 224.0, 1],
+"volta": [1200.0, 224.0, -1]
+}
+saidas = [{
+"ate": 9999.0,
+"de": 0.0,
+"entrada": "volta",
+"lado": "esquerda",
+"sala": "13A",
+"se": ""
+}, {
+"ate": 640.0,
+"de": 0.0,
+"entrada": "inicio",
+"lado": "direita",
+"sala": "14A",
+"se": "a13"
+}]
+
+[node name="Decoracao" type="Node2D" parent="." unique_id=1065919587]
+
+[node name="Fardo1" type="Sprite2D" parent="Decoracao" unique_id=2014401507]
+position = Vector2(96, 224)
+texture = ExtResource("2_5koo3")
+centered = false
+offset = Vector2(-15, -25)
+script = ExtResource("3_nn20q")
+
+[node name="Fardo2" type="Sprite2D" parent="Decoracao" unique_id=66990118]
+position = Vector2(304, 224)
+texture = ExtResource("2_5koo3")
+centered = false
+offset = Vector2(-15, -25)
+script = ExtResource("3_nn20q")
+
+[node name="Caixote1" type="Sprite2D" parent="Decoracao" unique_id=1760318458]
+position = Vector2(656, 224)
+texture = ExtResource("4_lgu3b")
+centered = false
+offset = Vector2(-12, -21)
+script = ExtResource("3_nn20q")
+
+[node name="Fardo3" type="Sprite2D" parent="Decoracao" unique_id=793387948]
+position = Vector2(896, 224)
+texture = ExtResource("2_5koo3")
+centered = false
+offset = Vector2(-15, -25)
+script = ExtResource("3_nn20q")
+
+[node name="Pranchas" type="TileMapLayer" parent="." unique_id=1982835227]
+tile_map_data = PackedByteArray("AAAVAAoAAAAIAAUAAAAWAAoAAAAKAAUAAAAXAAoAAAAJAAUAAAAYAAoAAAALAAUAAAAtAAoAAAAIAAUAAAAuAAoAAAAKAAUAAAAvAAoAAAAJAAUAAAAwAAoAAAALAAUAAAA1AAoAAAAIAAUAAAA2AAoAAAAKAAUAAAA3AAoAAAAJAAUAAAA4AAoAAAALAAUAAAA=")
+tile_set = ExtResource("5_0upt8")
+
+[node name="Massa" type="TileMapLayer" parent="." unique_id=230372631]
+material = ExtResource("6_k6s2n")
+tile_set = ExtResource("5_0upt8")
+
+[node name="Construcao" type="TileMapLayer" parent="." unique_id=1869995156]
+tile_set = ExtResource("5_0upt8")
+
+[node name="Bordas" type="TileMapLayer" parent="." unique_id=1057547041]
+tile_set = ExtResource("5_0upt8")
+collision_enabled = false
+
+[node name="Mato" type="TileMapLayer" parent="." unique_id=2100903769]
+tile_set = ExtResource("5_0upt8")
+collision_enabled = false
+
+[node name="Entidades" type="Node2D" parent="." unique_id=1643366818]
+
+[node name="Trilho1" type="Area2D" parent="Entidades" unique_id=1165111595]
+position = Vector2(0, 323.2)
+script = ExtResource("7_3jtnt")
+largura = 90
+
+[node name="Vagao1" type="StaticBody2D" parent="Entidades" unique_id=1905286237]
+position = Vector2(0, 224)
+script = ExtResource("8_ofhh1")
+largura = 12
+
+[node name="Vagao2" type="StaticBody2D" parent="Entidades" unique_id=2081469454]
+position = Vector2(256, 224)
+script = ExtResource("8_ofhh1")
+largura = 18
+
+[node name="Vagao3" type="StaticBody2D" parent="Entidades" unique_id=765228217]
+position = Vector2(544, 224)
+script = ExtResource("8_ofhh1")
+largura = 42
+
+[node name="Vagao4" type="StaticBody2D" parent="Entidades" unique_id=353879318]
+position = Vector2(1216, 224)
+script = ExtResource("8_ofhh1")
+tipo = "locomotiva"
+
+[node name="Vilao1" type="CharacterBody2D" parent="Entidades" unique_id=1069521633]
+position = Vector2(368, 160)
+script = ExtResource("9_2u5h8")
+especie = "atirador"
+
+[node name="Descanso1" type="Node2D" parent="Entidades" unique_id=455727845]
+position = Vector2(464, 224)
+script = ExtResource("10_1e1k6")
+
+[node name="Arena1" type="Node2D" parent="Entidades" unique_id=1183884339]
+position = Vector2(560, 224)
+script = ExtResource("11_iyjqg")
+ondas = "pistoleiro,pistoleiro|espingarda,atirador|escudo,dinamite,pistoleiro"
+marca = "a13"
+salto = true
+
+[node name="Frente" type="Node2D" parent="." unique_id=293536887]
+z_index = 20

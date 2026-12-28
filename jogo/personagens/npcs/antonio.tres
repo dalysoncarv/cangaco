@@ -1,0 +1,178 @@
+[gd_resource type="SpriteFrames" format=3]
+
+[ext_resource type="Texture2D" path="res://personagens/npcs/antonio.png" id="1"]
+
+[sub_resource type="AtlasTexture" id="a_repouso_0"]
+atlas = ExtResource("1")
+region = Rect2(0, 0, 56, 58)
+
+[sub_resource type="AtlasTexture" id="a_repouso_1"]
+atlas = ExtResource("1")
+region = Rect2(56, 0, 56, 58)
+
+[sub_resource type="AtlasTexture" id="a_repouso_2"]
+atlas = ExtResource("1")
+region = Rect2(112, 0, 56, 58)
+
+[sub_resource type="AtlasTexture" id="a_repouso_3"]
+atlas = ExtResource("1")
+region = Rect2(168, 0, 56, 58)
+
+[sub_resource type="AtlasTexture" id="a_caminhada_0"]
+atlas = ExtResource("1")
+region = Rect2(0, 58, 56, 58)
+
+[sub_resource type="AtlasTexture" id="a_caminhada_1"]
+atlas = ExtResource("1")
+region = Rect2(56, 58, 56, 58)
+
+[sub_resource type="AtlasTexture" id="a_caminhada_2"]
+atlas = ExtResource("1")
+region = Rect2(112, 58, 56, 58)
+
+[sub_resource type="AtlasTexture" id="a_caminhada_3"]
+atlas = ExtResource("1")
+region = Rect2(168, 58, 56, 58)
+
+[sub_resource type="AtlasTexture" id="a_caminhada_4"]
+atlas = ExtResource("1")
+region = Rect2(224, 58, 56, 58)
+
+[sub_resource type="AtlasTexture" id="a_caminhada_5"]
+atlas = ExtResource("1")
+region = Rect2(280, 58, 56, 58)
+
+[sub_resource type="AtlasTexture" id="a_trabalho_0"]
+atlas = ExtResource("1")
+region = Rect2(0, 116, 56, 58)
+
+[sub_resource type="AtlasTexture" id="a_trabalho_1"]
+atlas = ExtResource("1")
+region = Rect2(56, 116, 56, 58)
+
+[sub_resource type="AtlasTexture" id="a_trabalho_2"]
+atlas = ExtResource("1")
+region = Rect2(112, 116, 56, 58)
+
+[sub_resource type="AtlasTexture" id="a_trabalho_3"]
+atlas = ExtResource("1")
+region = Rect2(168, 116, 56, 58)
+
+[sub_resource type="AtlasTexture" id="a_pausa_0"]
+atlas = ExtResource("1")
+region = Rect2(0, 174, 56, 58)
+
+[sub_resource type="AtlasTexture" id="a_pausa_1"]
+atlas = ExtResource("1")
+region = Rect2(56, 174, 56, 58)
+
+[sub_resource type="AtlasTexture" id="a_pausa_2"]
+atlas = ExtResource("1")
+region = Rect2(112, 174, 56, 58)
+
+[sub_resource type="AtlasTexture" id="a_pausa_3"]
+atlas = ExtResource("1")
+region = Rect2(168, 174, 56, 58)
+
+[sub_resource type="AtlasTexture" id="a_reacao_0"]
+atlas = ExtResource("1")
+region = Rect2(0, 232, 56, 58)
+
+[sub_resource type="AtlasTexture" id="a_reacao_1"]
+atlas = ExtResource("1")
+region = Rect2(56, 232, 56, 58)
+
+[sub_resource type="AtlasTexture" id="a_reacao_2"]
+atlas = ExtResource("1")
+region = Rect2(112, 232, 56, 58)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("a_repouso_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("a_repouso_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("a_repouso_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("a_repouso_3")
+}],
+"loop": true,
+"name": &"repouso",
+"speed": 4.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("a_caminhada_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("a_caminhada_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("a_caminhada_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("a_caminhada_3")
+}, {
+"duration": 1.0,
+"texture": SubResource("a_caminhada_4")
+}, {
+"duration": 1.0,
+"texture": SubResource("a_caminhada_5")
+}],
+"loop": true,
+"name": &"caminhada",
+"speed": 9.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("a_trabalho_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("a_trabalho_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("a_trabalho_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("a_trabalho_3")
+}],
+"loop": true,
+"name": &"trabalho",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("a_pausa_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("a_pausa_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("a_pausa_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("a_pausa_3")
+}],
+"loop": true,
+"name": &"pausa",
+"speed": 3.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("a_reacao_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("a_reacao_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("a_reacao_2")
+}],
+"loop": false,
+"name": &"reacao",
+"speed": 6.0
+}]

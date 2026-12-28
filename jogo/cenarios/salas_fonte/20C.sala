@@ -1,0 +1,50 @@
+# 20C · O Sertão Verde — epílogo: a água chegou e todo mundo dança
+id 20C
+nome O Sertão Verde
+tam 108 23
+fundo 21
+musica epilogo
+ambiente agua
+tom #ffffff
+segura
+festa
+entrada inicio 1.4 18 1
+entrada volta 80 18 1
+saida direita 10A inicio
+b 0 18 24 5
+b 24 21 10 2
+b 34 18 26 5
+b 60 21 8 2
+b 68 18 40 5
+p 24 18 10
+p 60 18 8
+e agua 24 19 largura=10 fundo=2 condicao=
+e agua 60 19 largura=8 fundo=2 condicao=
+deco ipe_amarelo 6 18
+deco flores 9.6 18
+deco flores 12 18
+e visita 15 18 quem=coronel
+e comporta 20 18 marca=chefao_senhor
+deco flores 35.6 18
+e morador 37 18 quem=celina fala=verde_celina
+deco casa_b 42 18
+e morador 47 18 quem=ze fala=verde_ze vira=-1
+deco placa 49 18
+deco ipe_rosa 53 18
+e morador 56 18 quem=antonio fala=verde_antonio vira=-1
+deco flores 58.6 18
+e bicho 40 18 especie=galinha de=36 ate=46
+e bicho 54 18 especie=cabra de=50 ate=58
+e visita 71 18 quem=sebastiao
+deco toldo 74 18
+deco banca 78.6 18
+e morador 76.6 18 quem=ronaldo fala=verde_ronaldo vira=-1
+deco flores 82 18
+deco bandeirinhas 80 11 pendura
+deco bandeirinhas 88 10.4 pendura
+deco bandeirinhas 96 11 pendura
+e arraial 89 18 pares=-5,-7.4,10,12.6
+e maria_festa 96 18
+deco ipe_amarelo 101 18
+deco flores 104 18
+e morador 104 18 quem=padre fala=verde_padre vira=-1

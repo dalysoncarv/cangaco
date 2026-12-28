@@ -1,0 +1,52 @@
+# 04B · Fole da Terra — caju no ar devolve o dash; zabumba lança para cima
+id 04B
+nome Fole da Terra
+tam 92 23
+musica fase04
+ambiente vale
+tom #c8c0ea
+entrada inicio 1.4 18 1
+entrada volta 89.6 18 -1
+saida esquerda 04A volta
+saida direita 05A inicio
+b 0 18 14 5
+b 14 22 24 1
+b 38 18 15 5
+b 53 10 12 13
+b 65 18 27 5
+b 0 0 92 2
+b 6 2 5 3
+b 72 2 9 4
+p 17 16 4
+p 23 14 4
+p 33 14 5
+e espinhos 14 22 largura=24
+e folego 30 11.4
+e mola 50 18 forca=540
+e mola 68 18 forca=540
+e estalactite 43 2
+e estalactite 75 6
+e estalactite 79 6
+deco pingente 3 2 pendura
+deco pingente 20 2 pendura
+deco pingente 58 2 pendura
+deco cristal 4 18
+e luz 4 17 cor=#C771F5 raio=1.0
+deco cogumelo 11 18
+e luz 11 17 cor=#50C8E0 raio=0.8
+deco cristal 41 18
+e luz 41 17 cor=#50C8E0 raio=1.0
+deco cogumelo 46 18
+deco caveira_boi 56 10
+deco cristal 62 10
+e luz 62 9 cor=#C771F5 raio=1.0
+deco pedra 73 18
+deco cogumelo 82 18
+e luz 82 17 cor=#50C8E0 raio=0.9
+deco cristal 87 18
+e luz 87 17 cor=#C771F5 raio=0.9
+e dica 11 18 texto=~o_caju_devolve_o_dash largura=6
+e dica 46 18 texto=~pule_na_zabumba largura=6
+e vilao 45 18 especie=alma
+e vilao 58 10 especie=alma
+e vilao 80 18 especie=alma

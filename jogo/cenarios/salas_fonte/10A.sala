@@ -1,0 +1,60 @@
+# 10A · Vila do Forró Sem Fim — quem para, dança
+id 10A
+nome Vila do Forró Sem Fim
+tam 112 23
+musica forro
+ambiente feira
+tom #ddd0ee
+segura
+festa
+entrada inicio 1.4 18 1
+entrada volta 108 18 -1
+saida esquerda 09B volta
+saida direita 11A inicio
+entrada festa 63 18 1
+b 0 18 112 5
+deco juazeiro 6 18
+deco placa 11 18
+deco casa_b 17 18
+deco bandeirinhas 25 11 pendura
+deco casa_a 32 18
+deco bandeirinhas 33 10.4 pendura
+deco lampiao 37 18
+e luz 37 14.6 raio=1.0 tremula=sim
+deco bandeirinhas 41 11 pendura
+deco banca 41 18
+deco bandeirinhas 49 10.4 pendura
+deco bandeirinhas 57 11 pendura
+deco bandeirinhas 65 10.4 pendura
+deco bandeirinhas 73 11 pendura
+deco balao 21 8.5
+e luz 21 7.5 cor=#FFA050 raio=0.7
+deco balao 45 7.5
+e luz 45 6.5 cor=#FFA050 raio=0.7
+deco balao 68 8
+e luz 68 7 cor=#FFA050 raio=0.7
+deco balao 90 7.5
+e luz 90 6.5 cor=#FFA050 raio=0.7
+deco toldo 74 18
+deco potes 78 18
+deco casa_c 83 18
+deco lampiao 78.8 18
+e luz 78.8 14.6 raio=1.0 tremula=sim
+deco igreja 94 18 z=-1
+deco lampiao 100 18
+e luz 100 14.6 raio=1.0 tremula=sim
+deco cartaz 106 18
+e fogueira 26 18
+e arraial 57 18
+e morador 14 18 quem=antonio fala=festa_antonio
+e morador 23 18 quem=celina fala=festa_celina
+e morador 41.4 18 quem=ronaldo fala=festa_ronaldo
+e morador 74 18 quem=maria fala=festa_maria vira=-1 condicao=!maria_raptada
+e morador 80.6 18 quem=ze fala=festa_ze vira=-1
+e morador 97.6 18 quem=padre fala=festa_padre vira=-1
+e bicho 29 18 especie=galinha de=26 ate=36
+e bicho 86 18 especie=galinha de=82 ate=90
+e dica 9 18 texto=~fique_parado_e_sinta_o_forró largura=6
+e examinavel 105 18 evento=ver_creditos rotulo=VER_CRÉDITOS condicao=maria_salva
+e maria_festa 65.4 18
+

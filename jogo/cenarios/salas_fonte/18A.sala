@@ -1,0 +1,65 @@
+# 18A · A Mina Escondida — carrinhos, estacas e pedra solta
+id 18A
+nome Trilhos no Escuro
+tam 142 23
+musica fase18
+ambiente vale
+tom #d0c0c8
+entrada inicio 1.4 18 1
+entrada vela 56 16 1
+entrada volta 139 16 -1
+saida esquerda 17B volta
+saida direita 18B inicio
+b 0 0 142 3
+b 0 18 14 5
+b 14 16 10 7
+b 53 16 10 7
+b 63 18 22 5
+b 85 15 6 8
+b 104 8 5 1
+b 121 15 8 8
+b 129 16 13 7
+p 70 15 4
+e carrinho 25.7 16 dx=25.6
+e estaca 33 16
+e estaca 40 16
+e estaca 46.5 16
+e carrinho 92.7 15 dx=26.6
+e estaca 99 15
+e estaca 104.5 15
+e estaca 110 15
+e estaca 115.5 15
+e estalactite 67 3
+e estalactite 73 3
+e estalactite 78 3
+e estalactite 82 3
+deco escora 4.5 18
+e luz 4.5 16 cor=#FFB060 raio=1.0 tremula=sim
+deco escora 18 16
+e luz 18 14 cor=#FFB060 raio=1.0 tremula=sim
+deco minerio 11.6 18
+deco escora 58 16
+e luz 58 14 cor=#FFB060 raio=1.0 tremula=sim
+deco minerio_azul 61 16
+e luz 61 15 cor=#50D8CC raio=0.8
+deco minerio 66 18
+e luz 66 17 cor=#FCC848 raio=0.8
+deco minerio_azul 76 18
+e luz 76 17 cor=#50D8CC raio=0.8
+deco minerio 83 18
+deco escora 88 15
+e luz 88 13 cor=#FFB060 raio=1.0 tremula=sim
+deco escora 125 15
+e luz 125 13 cor=#FFB060 raio=1.0 tremula=sim
+deco minerio 131 16
+e luz 131 15 cor=#FCC848 raio=0.8
+deco minerio_azul 137 16
+e luz 137 15 cor=#50D8CC raio=0.8
+e morador 9 18 quem=ze fala=mina_ze vira=-1
+e dica 21 16 texto=~suba_e_pule_as_estacas largura=5
+e descanso 56 16 entrada=vela
+e vilao 72 18 especie=escudo
+e vilao 80 18 especie=dinamite
+e vilao 106 8 especie=atirador
+e vilao 131 16 especie=espingarda
+e coletavel 71.6 13 tipo=coracao

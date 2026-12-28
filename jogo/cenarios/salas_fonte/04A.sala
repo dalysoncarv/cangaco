@@ -1,0 +1,64 @@
+# 04A · Caverna das Almas — o teto avisa antes de cair; primeiro vão que pede dash
+id 04A
+nome Caverna das Almas
+tam 110 23
+musica fase04
+ambiente vale
+tom #c8c0ea
+entrada inicio 1.4 18 1
+entrada volta 107.6 18 -1
+saida direita 04B inicio
+b 0 18 22 5
+b 22 22 5 1
+b 27 18 14 5
+b 41 16 8 7
+b 49 22 6 1
+b 55 17 16 6
+b 62 14 4 3
+b 71 22 5 1
+b 76 18 34 5
+b 0 0 110 3
+b 12 3 6 2
+b 44 3 10 3
+b 80 3 14 4
+e espinhos 22 22 largura=5
+e espinhos 49 22 largura=6
+e espinhos 71 22 largura=5
+e estalactite 33 3
+e estalactite 37 3
+e estalactite 59 3
+e estalactite 69 3
+e estalactite 84 7
+e estalactite 88 7
+deco pingente 6 3 pendura
+deco pingente 14 5 pendura
+deco pingente 24 3 pendura
+deco pingente 47 6 pendura
+deco pingente 73 3 pendura
+deco pingente 98 3 pendura
+deco cristal 4.4 18
+e luz 4.4 17 cor=#50C8E0 raio=1.0
+deco cogumelo 14 18
+deco cogumelo 19 18
+e luz 19 17 cor=#C771F5 raio=0.8
+deco cristal 29 18
+e luz 29 17 cor=#C771F5 raio=0.9
+deco caveira_boi 39 18
+deco cristal 43 16
+e luz 43 15 cor=#50C8E0 raio=0.9
+deco cogumelo 57 17
+e luz 57 16 cor=#C771F5 raio=0.8
+deco cristal 64 14
+e luz 64 13 cor=#50C8E0 raio=0.9
+deco pedra 78 18
+deco cogumelo 82 18
+e luz 82 17 cor=#C771F5 raio=0.9
+deco caveira_boi 95 18
+deco cristal 103 18
+e luz 103 17 cor=#50C8E0 raio=1.0
+e morador 9 18 quem=padre
+e dica 46 16 acoes=dash texto=~gasta_fôlego:_olhe_a_barra_verde largura=6
+e folego 52 12.4
+e vilao 35 18 especie=alma
+e vilao 60 17 especie=alma
+e vilao 92 18 especie=alma

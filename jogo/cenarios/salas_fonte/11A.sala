@@ -1,0 +1,51 @@
+# 11A · A Noite do Rapto — a festa, Sebastião e a rua escura
+id 11A
+nome Praça do Forró
+tam 118 23
+musica forro
+ambiente feira
+tom #c8c0e4
+festa
+entrada inicio 1.4 18 1
+entrada praca 34 18 1
+entrada volta 115 18 -1
+saida esquerda 10A volta
+saida direita 11B inicio 0 40 maria_raptada
+b 0 18 74 5
+b 78 18 40 5
+b 74 22 4 1
+b 86 15 7 3
+b 98 14 6 4
+p 68 14 5
+p 79 14 5
+deco casa_c 7 18
+deco bandeirinhas 16 11 pendura
+deco bandeirinhas 24 10.4 pendura
+deco bandeirinhas 32 11 pendura
+deco bandeirinhas 40 10.4 pendura
+deco lampiao 13 18
+e luz 13 14.6 raio=1.0 tremula=sim
+deco balao 28 7.5
+e luz 28 6.5 cor=#FFA050 raio=0.7
+deco banca 40 18
+e arraial 24 18 pares=-7,7,9.5 para=festa_parou
+e rapto 35 18
+e morador 9.6 18 quem=celina fala=rapto_celina condicao=maria_raptada
+e morador 43 18 quem=ze fala=rapto_ze condicao=maria_raptada vira=-1
+deco casa_a 55 18
+deco cartaz 60.4 18
+deco lampiao 62 18
+e luz 62 14.6 raio=0.9 tremula=sim
+deco barril 65 18
+e espinhos 74 22 largura=4
+deco sobrado 82 18 z=-1
+deco lampiao 95 18
+e luz 95 14.6 raio=0.9 tremula=sim
+deco potes 90 15
+deco casa_b 110 18
+deco bandeira_bigode 101 14
+e vilao 58 18 especie=pistoleiro condicao=maria_raptada
+e vilao 70 14 especie=pistoleiro condicao=maria_raptada
+e vilao 89 15 especie=pistoleiro condicao=maria_raptada
+e vilao 107 18 especie=espingarda condicao=maria_raptada
+e dica 48 18 acoes=lenco texto=~quebra_escudo_e_devolve_dinamite largura=6 condicao=maria_raptada

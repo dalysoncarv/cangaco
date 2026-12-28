@@ -1,0 +1,17 @@
+[remap]
+
+importer="font_data_bmfont"
+type="FontFile"
+uid="uid://dd8oalqj22v1l"
+path="res://.godot/imported/cordel.fnt-ba3a8e49358ba6f4215d1a949bc0d9de.fontdata"
+
+[deps]
+
+source_file="res://fontes/cordel.fnt"
+dest_files=["res://.godot/imported/cordel.fnt-ba3a8e49358ba6f4215d1a949bc0d9de.fontdata"]
+
+[params]
+
+fallbacks=[]
+compress=true
+scaling_mode=2

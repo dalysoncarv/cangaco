@@ -1,0 +1,65 @@
+CANGAÇO CELESTE
+Versão 1.0 · O sertão verde
+
+COMO JOGAR
+  1. Extraia a pasta inteira do ZIP. O jogo precisa dos arquivos lado a lado.
+  2. Abra CangacoCeleste.exe.
+  O executável não tem assinatura digital, então o Windows pode mostrar um aviso
+  do SmartScreen na primeira abertura.
+
+COMANDOS             TECLADO            CONTROLE
+  Andar e mirar      A D W S ou setas   analógico ou direcional
+  Pular              Espaço             A
+  Dash               Shift              X
+  Usar o lenço       J                  RT
+  Atirar             K ou clique        RB
+  Conversar          E                  Y
+  Pausar             Esc                Menu
+  Recomeçar a sala   R                  Voltar (segurar)
+  Tudo pode ser trocado em Configurações, aba Controles.
+
+DICAS
+  Cada dash gasta fôlego: a barra fica embaixo dos corações e enche no chão.
+  O caju devolve o dash no ar. A zabumba lança para cima.
+  A Luger é presente de Maria, na fase 5. Atira para a frente, na diagonal e para cima.
+  A fase 10 abre depois do Mandacaru-Rei. Lá, fique parado e dance.
+  Escudo racha se você teimar: seis tiros de frente quebram a tábua. O lenço quebra de uma vez.
+  Na serra, os degraus de luz piscam antes de sumir.
+  Os espelhos da Santa acendem com tiro, com lenço ou com o botão de conversar.
+  Dinamite volta: bata nela com o lenço ou acerte um tiro.
+  Na fazenda, quem fica na luz do holofote chama o bando.
+  O lenço puxa Severino até argolas próximas e também dá uma chicotada curta.
+  Cada inimigo só abre a guarda depois de atacar.
+  Baixo + Pular desce de uma tábua.
+  O modo Assistida reduz o dano à metade e aumenta as folgas.
+
+NOVO NA 1.0
+  O jogo tem fim: fases 17 a 20, com a serra, a mina, a torre e o horizonte.
+  Dois duelos novos: a Santa da Serra, que é uma prova, e o Senhor do Deserto, em duas partes.
+  Epílogo no sertão verde e créditos finais.
+  O escudo dos capangas racha e quebra com tiros.
+  Quem cai numa barricada volta na mesma leva de capangas.
+  Câmera mais calma e aba Conforto nas configurações, com letra maior nas falas.
+  Prancha que fica a um triz do pé agora conta como alcançada.
+
+NOVO NA 0.7
+  Fases 11 a 16: Sebastião do Bigode Grosso leva Maria Bonita no meio da festa.
+  Seis tipos de capanga armado, barricadas, briga em cima do trem e duelo no casarão.
+  Pelo mapa, a fase 11 já está aberta. Pela história, ela começa à direita da vila.
+
+NOVO NA 0.6
+  Fases 4 a 9 refeitas, cada uma com duas salas, cenário e músicas próprios.
+  Vila do Forró Sem Fim, com três forrós originais em 8 bits.
+  Chefes das fases 8 e 9 redesenhados, com golpes próprios.
+  Vilões com corpo físico: não atravessam mais parede.
+  Movimento mais solto e desenho liso também em monitores de 120 e 144 Hz.
+
+PROGRESSO
+  O jogo salva ao entrar em cada sala e a cada acontecimento.
+  Pasta: %APPDATA%\CangacoCeleste
+
+REQUISITOS
+  Windows 10 ou 11 de 64 bits e placa de vídeo com OpenGL 3.3.
+  Não precisa de internet nem de instalação.
+
+As falas são ficção. Licenças na pasta licencas.

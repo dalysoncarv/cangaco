@@ -1,0 +1,69 @@
+# 02A · Feira de Sábado — área segura; Ronaldo, Zé, Maria; muda depois da água
+id 02A
+nome Feira de Sábado
+tam 120 23
+musica peso_de_mel
+ambiente feira
+tom #efd9d2
+segura
+entrada inicio 1.4 18 1
+entrada volta 117.6 18 -1
+entrada escada 103 18 -1
+entrada retorno 40 18 1
+saida esquerda 01D volta
+saida direita 02B inicio
+b 0 18 120 5
+deco casa_b 5.4 18
+deco lampiao 10.4 18
+e luz 10.4 14.6 raio=0.9 tremula=sim
+e bica 15 18 condicao=agua
+deco lata 18.2 18 se=!agua
+deco lata_cheia 18.2 18 se=agua
+deco casa_a 23.4 18
+deco bandeirinhas 30.4 12.4 pendura
+deco banca 32.4 18
+deco potes 28.4 18
+deco barril 36.4 18
+e npc 30.6 18 quem=ronaldo de=29 ate=33 parado=sim vira=1
+deco casa_c 42.6 18
+deco bandeirinhas 38.6 12 pendura
+deco palma 47.4 18
+e npc 49.4 18 quem=antonio condicao=sino de=48 ate=52 vira=-1
+deco pedra 51.6 18 se=sino
+deco lampiao 54.2 18
+e luz 54.2 14.6 raio=0.9 tremula=sim
+deco igreja 58.6 18 z=-1
+deco caixote 64.2 18
+deco caixote 65.8 18
+deco caixote 65 16.7
+e npc 65 15.4 quem=ze de=62 ate=66 parado=sim vira=-1 salto=2.6
+deco casa_b 71.4 18
+deco placa 75.4 18 se=agua&matriz_entregue
+deco varal 79.4 18
+deco lampiao 83 18
+e luz 83 14.6 raio=0.9 tremula=sim
+deco toldo 87 18
+deco barril 90.4 18
+deco potes 84.8 18
+e npc 86.4 18 quem=maria de=85 ate=89 vira=1 condicao=!agua
+e npc 88 18 quem=maria de=86 ate=91 vira=-1 condicao=agua
+deco casa_a 96 18
+deco sobrado 107.4 18
+deco escada 103 18 se=escada_aberta
+deco escada 103 17 se=escada_aberta
+deco escada 103 16 se=escada_aberta
+deco escada 103 15 se=escada_aberta
+deco escada 103 14
+deco escada 103 13
+deco escada 103 12
+e examinavel 103 18 evento=subir_escada condicao=escada_aberta rotulo=SUBIR
+e examinavel 103 18 dialogo=escada_presa condicao=!escada_aberta rotulo=EXAMINAR
+e npc 76.8 18 quem=padre condicao=agua de=75 ate=78 vira=-1
+e npc 21 18 quem=celina condicao=agua de=19 ate=23 vira=-1
+deco arbusto 26 18 vento=1
+deco juazeiro 114.6 18 vento=1.4
+e bicho 38 18 especie=galinha de=34 ate=46
+e bicho 73 18 especie=galinha de=68 ate=80
+e bicho 74.6 18 especie=galinha de=68 ate=80
+e bicho 99 18 especie=cabra de=92 ate=101
+e fita 101 18 comprimento=16 haste=30

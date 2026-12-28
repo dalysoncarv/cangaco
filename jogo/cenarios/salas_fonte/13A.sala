@@ -1,0 +1,40 @@
+# 13A · O Trem do Algodão — de vagão em vagão
+id 13A
+nome Teto dos Vagões
+tam 124 23
+musica fase13
+ambiente vento_sertao
+tom #fffaf0
+entrada inicio 1.6 14 1
+entrada volta 121 14 -1
+saida esquerda 12B volta
+saida direita 13B inicio
+e trilho 0 20.2 largura=124
+e vagao 0 14 largura=17
+e vagao 21 14 largura=18
+e vagao 43 14 largura=16
+e vagao 64 13 largura=14
+e vagao 83 14 largura=16
+e vagao 103 14 largura=21
+p 28 10 5
+p 68 9 5
+p 89 10 5
+deco fardo 6 14
+deco fardo 7.8 14
+deco caixote 12 14
+deco fardo 26 14
+deco barril 36 14
+deco fardo 50 14
+deco fardo 51.6 14
+deco caixote 74 13
+deco bandeira_bigode 94 14
+deco fardo 109 14
+deco caixote 118 14
+e vilao 31 10 especie=atirador
+e vilao 34 14 especie=pistoleiro
+e vilao 54 14 especie=escudo
+e vilao 70 13 especie=dinamite
+e vilao 91 10 especie=atirador
+e vilao 96 14 especie=espingarda
+e vilao 113 14 especie=pistoleiro
+e folego 81 10

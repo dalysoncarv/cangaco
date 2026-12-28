@@ -1,0 +1,47 @@
+# 09A · Cidade Perdida — telhados, telhas soltas e capuzes que saltam
+id 09A
+nome Cidade Perdida
+tam 114 23
+musica fase09
+ambiente feira
+tom #e6d4ea
+entrada inicio 1.4 18 1
+entrada volta 111.6 18 -1
+saida esquerda 08B volta
+saida direita 09B inicio
+b 0 18 20 5
+b 20 22 16 1
+b 36 16 12 7
+b 48 22 10 1
+b 58 16 10 7
+b 68 22 6 1
+b 74 18 40 5
+b 88 15 5 3
+p 22 16 4
+p 29 14 5
+e telha 50 15
+e telha 53 15
+e telha 56 15
+e espinhos 20 22 largura=16
+e espinhos 48 22 largura=10
+e espinhos 68 22 largura=6
+deco casa_b 5 18 cor=#a898b8
+deco lampiao 16 18
+e luz 16 14.6 cor=#FFD27a raio=1.0 tremula=sim
+deco coluna 39 16
+deco potes 45 16
+deco lampiao 65 16
+e luz 65 12.6 cor=#FFD27a raio=1.0 tremula=sim
+deco casa_a 79 18 cor=#a898b8
+deco lampiao 86 18
+e luz 86 14.6 cor=#FFD27a raio=1.0 tremula=sim
+deco sobrado 98 18 cor=#a898b8
+deco coluna 105 18
+deco lampiao 108 18
+e luz 108 14.6 cor=#FFD27a raio=1.0 tremula=sim
+e morador 11 18 quem=ze
+e descanso 103 18 entrada=volta
+e vilao 42 16 especie=capuz
+e vilao 62 16 especie=capuz
+e vilao 82 18 especie=capuz
+e vilao 96 18 especie=rifle

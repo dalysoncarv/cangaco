@@ -1,0 +1,49 @@
+# 02C · Beco da Bica — esperar a recarga do sentinela; primeira válvula aberta com o lenço
+id 02C
+nome Beco da Bica
+tam 100 23
+musica peso_de_mel
+ambiente vento_sertao
+tom #e6d2e2
+entrada inicio 1.4 18 1
+entrada volta 97.6 18 -1
+saida esquerda 02B volta
+saida direita 02D inicio
+b 0 18 50 5
+c 19 16 2 2
+c 46 16 2 2
+b 50 16 16 7
+c 66 6 3 6
+r 65 5 5 1
+b 66 16 4 7
+b 70 18 30 5
+c 74 16 2 2
+c 91 16 2 2
+frente cobertura 20 18
+frente cobertura 47 18
+frente cobertura 75 18
+frente cobertura 92 18
+deco casa_a 6.4 18
+deco lampiao 14 18
+e luz 14 14.6 raio=1 tremula=sim
+e npc 11 18 quem=maria de=9 ate=13 vira=1
+deco casa_c 28 18
+deco barril 23.4 18
+deco casa_b 38 18
+deco varal 33.6 18
+deco aviso 43.4 18
+e sentinela 36 18 de=27 ate=43
+e dica 22.6 18 acoes=lenco texto=~bata_enquanto_ele_recarrega largura=5
+deco lampiao 52.4 16
+e luz 52.4 12.6 raio=1 tremula=sim
+e bica 60.4 16 condicao=valvula_bica
+e mecanismo 56 16 tipo=valvula marca=valvula_bica evento=valvula
+e dica 56 16 acoes=lenco texto=~gire_a_válvula_com_o_lenço largura=6 ate_marca=valvula_bica
+e portao 67 16 marca=valvula_bica altura=4
+deco casa_b 80 18
+deco caixote 86 18
+deco lampiao 95.4 18
+e luz 95.4 14.6 raio=1 tremula=sim
+e sentinela 83 18 de=78 ate=89
+e bicho 97 18 especie=galinha de=95 ate=98
+frente arco 67.5 12.8

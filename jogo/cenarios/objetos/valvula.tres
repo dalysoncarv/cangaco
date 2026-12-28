@@ -1,0 +1,77 @@
+[gd_resource type="SpriteFrames" format=3]
+
+[ext_resource type="Texture2D" path="res://cenarios/objetos/valvula.png" id="1"]
+
+[sub_resource type="AtlasTexture" id="a_presa_0"]
+atlas = ExtResource("1")
+region = Rect2(0, 0, 40, 30)
+
+[sub_resource type="AtlasTexture" id="a_gira_0"]
+atlas = ExtResource("1")
+region = Rect2(0, 30, 40, 30)
+
+[sub_resource type="AtlasTexture" id="a_gira_1"]
+atlas = ExtResource("1")
+region = Rect2(40, 30, 40, 30)
+
+[sub_resource type="AtlasTexture" id="a_gira_2"]
+atlas = ExtResource("1")
+region = Rect2(80, 30, 40, 30)
+
+[sub_resource type="AtlasTexture" id="a_gira_3"]
+atlas = ExtResource("1")
+region = Rect2(120, 30, 40, 30)
+
+[sub_resource type="AtlasTexture" id="a_gira_4"]
+atlas = ExtResource("1")
+region = Rect2(160, 30, 40, 30)
+
+[sub_resource type="AtlasTexture" id="a_gira_5"]
+atlas = ExtResource("1")
+region = Rect2(200, 30, 40, 30)
+
+[sub_resource type="AtlasTexture" id="a_solta_0"]
+atlas = ExtResource("1")
+region = Rect2(0, 60, 40, 30)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("a_presa_0")
+}],
+"loop": false,
+"name": &"presa",
+"speed": 1.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("a_gira_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("a_gira_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("a_gira_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("a_gira_3")
+}, {
+"duration": 1.0,
+"texture": SubResource("a_gira_4")
+}, {
+"duration": 1.0,
+"texture": SubResource("a_gira_5")
+}],
+"loop": true,
+"name": &"gira",
+"speed": 14.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("a_solta_0")
+}],
+"loop": false,
+"name": &"solta",
+"speed": 1.0
+}]

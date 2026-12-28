@@ -1,0 +1,45 @@
+# 06B · Rua das Velas — telhas que cedem e muro alto vencido na zabumba
+id 06B
+nome Rua das Velas
+tam 94 23
+musica fase06
+ambiente vale
+tom #cfe2d6
+entrada inicio 1.4 18 1
+entrada volta 91.6 18 -1
+saida esquerda 06A volta
+saida direita 07A inicio
+b 0 18 12 5
+b 12 22 17 1
+b 29 18 37 5
+b 43 12 3 6
+b 66 22 8 1
+b 74 18 20 5
+e telha 14.4 17
+e telha 18 16.4
+e telha 21.6 16.4
+e telha 25.4 17
+e espinhos 12 22 largura=17
+e espinhos 66 22 largura=8
+e mola 40 18 forca=480
+e mola 49 18 forca=480
+e folego 70 13
+deco lapide 4 18
+deco velas 6.4 18
+e luz 6.4 17 cor=#FFBE78 raio=0.8 tremula=sim
+deco lapide 31.4 18
+deco coluna 34 18
+deco velas 44.4 12
+e luz 44.4 11 cor=#78E0A8 raio=1.0 tremula=sim
+deco lapide 53 18
+deco velas 55.4 18
+e luz 55.4 17 cor=#FFBE78 raio=0.8 tremula=sim
+deco lapide 63 18
+deco coluna 76.4 18
+deco lapide 80 18
+deco velas 86 18
+e luz 86 17 cor=#FFBE78 raio=0.8 tremula=sim
+deco lapide 89 18
+e vilao 36 18 especie=vulto
+e vilao 59 18 especie=vulto
+e vilao 83 18 especie=alma

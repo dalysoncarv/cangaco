@@ -1,0 +1,49 @@
+# 07A · Fortaleza Vermelha — subir o bastião e atravessar o pátio
+id 07A
+nome Fortaleza Vermelha
+tam 114 23
+musica fase07
+ambiente vento_sertao
+tom #f0d2c8
+entrada inicio 1.4 18 1
+entrada volta 111.6 18 -1
+entrada meio 81 18 1
+saida esquerda 06B volta
+saida direita 07B inicio
+b 0 18 20 5
+b 20 15 10 8
+b 30 12 8 11
+b 38 21 6 2
+b 44 12 8 11
+b 52 18 22 5
+b 74 22 5 1
+b 79 18 35 5
+b 89 15 3 3
+b 98 15 3 3
+p 38 12 6
+e espinhos 38 21 largura=6
+e espinhos 58 18 largura=3
+e espinhos 74 22 largura=5
+deco bandeira 5 18
+deco barril 14 18
+deco caixote 16 18
+deco lampiao 22 15
+e luz 22 11.6 cor=#FF9050 raio=1.0 tremula=sim
+deco bandeira 33 12
+deco bandeira 50 12
+deco caixote 54 18
+deco lampiao 64 18
+e luz 64 14.6 cor=#FF9050 raio=1.0 tremula=sim
+deco barril 72 18
+deco lampiao 86 18
+e luz 86 14.6 cor=#FF9050 raio=1.0 tremula=sim
+deco bandeira 95 18
+deco barril 108 18
+deco caixote 110 18
+e morador 9 18 quem=antonio
+e descanso 81 18 entrada=meio
+e vilao 27 15 especie=vermelho
+e vilao 48 12 especie=vermelho
+e vilao 69 18 especie=vermelho
+e vilao 94 18 especie=vermelho
+e vilao 104 18 especie=vermelho

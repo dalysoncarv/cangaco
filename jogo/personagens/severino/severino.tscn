@@ -1,0 +1,34 @@
+[gd_scene load_steps=7 format=3]
+
+[ext_resource type="Script" path="res://personagens/severino/severino.gd" id="1"]
+[ext_resource type="SpriteFrames" path="res://personagens/severino/severino.tres" id="2"]
+[ext_resource type="Script" path="res://personagens/severino/tecido.gd" id="3"]
+[ext_resource type="Shader" path="res://cenarios/shaders/personagem.gdshader" id="4"]
+
+[sub_resource type="RectangleShape2D" id="corpo"]
+size = Vector2(12, 26)
+
+[sub_resource type="ShaderMaterial" id="mat"]
+shader = ExtResource("4")
+
+[node name="Severino" type="CharacterBody2D"]
+collision_layer = 2
+collision_mask = 49
+floor_snap_length = 3.0
+safe_margin = 0.04
+script = ExtResource("1")
+
+[node name="Forma" type="CollisionShape2D" parent="."]
+position = Vector2(0, -13)
+shape = SubResource("corpo")
+
+[node name="Tecido" type="Node2D" parent="."]
+z_index = 1
+script = ExtResource("3")
+
+[node name="Sprite" type="AnimatedSprite2D" parent="."]
+z_index = 2
+material = SubResource("mat")
+position = Vector2(0, -22)
+sprite_frames = ExtResource("2")
+animation = &"repouso"

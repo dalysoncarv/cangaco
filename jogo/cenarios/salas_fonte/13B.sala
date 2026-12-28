@@ -1,0 +1,27 @@
+# 13B · Vagão do Bigode — a briga em cima do trem
+id 13B
+nome Vagão do Bigode
+tam 90 23
+musica fase13
+ambiente vento_sertao
+tom #fffaf0
+entrada inicio 1.6 14 1
+entrada vela 29 14 1
+entrada volta 75 14 -1
+saida esquerda 13A volta
+saida direita 14A inicio 0 40 a13
+e trilho 0 20.2 largura=90
+e vagao 0 14 largura=12
+e vagao 16 14 largura=18
+e vagao 34 14 largura=42
+e vagao 76 14 tipo=locomotiva
+p 21 10 4
+deco fardo 6 14
+deco fardo 19 14
+deco caixote 41 14
+deco fardo 56 14
+e vilao 23 10 especie=atirador
+e descanso 29 14 entrada=vela
+p 45 10 4
+p 53 10 4
+e arena 35 14 marca=a13 salto=sim ondas=pistoleiro,pistoleiro|espingarda,atirador|escudo,dinamite,pistoleiro

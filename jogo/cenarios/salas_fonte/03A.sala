@@ -1,0 +1,54 @@
+# 03A · Poleiros — corvos marcam o chão antes do mergulho; patamares altos ou rota baixa mais segura
+id 03A
+nome Poleiros
+tam 112 28
+musica pena_sobre_pedra
+ambiente vale
+tom #d6d0f2
+entrada inicio 1.4 22 1
+entrada volta 109.6 20 -1
+saida esquerda 02D volta
+saida direita 03B inicio
+b 0 22 14 6
+b 14 25 98 3
+p 15 20 2
+b 18 18 8 2
+b 30 17 8 2
+b 42 18 8 2
+b 54 17 8 2
+b 66 16 6 2
+p 75 18 4
+p 80 20 3
+b 84 23 3 2
+b 87 21 3 4
+b 90 20 22 5
+deco poleiro 24.4 18
+e corvo 24.4 13.95
+deco poleiro 36.4 17
+e corvo 36.4 12.95 atraso=0.5
+deco poleiro 55.4 17
+e corvo 55.4 12.95
+deco poleiro 79.6 25
+e corvo 79.6 20.95
+e coletavel 69 15 tipo=coracao
+e dica 9 22 texto=~sombra_no_chão_é_aviso_de_mergulho largura=8
+e dica 26.4 18 acoes=lenco texto=~corvo_cansado_não_voa largura=4
+deco cristal 4 22
+e luz 4 21.4 cor=#C771F5 raio=0.8
+deco arbusto 11 22 vento=1
+deco cristal 28 25
+e luz 28 24.4 cor=#C771F5 raio=0.8
+deco pedra 33 25
+deco cristal 46 25
+e luz 46 24.4 cor=#8198DA raio=0.8
+deco caveira_boi 51 25
+deco pedra 60 25
+deco cristal 64 25
+e luz 64 24.4 cor=#C771F5 raio=0.8
+deco gaiola 45 18
+deco arbusto 73 25 vento=1
+deco bandeira 93 20
+deco arbusto 97 20 vento=1
+deco cristal 101 20
+e luz 101 19.4 cor=#8198DA raio=0.9
+e fita 106 20 comprimento=20 haste=34

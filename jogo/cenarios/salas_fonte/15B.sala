@@ -1,0 +1,34 @@
+# 15B · Pátio do Casarão — última barricada
+id 15B
+nome Pátio do Casarão
+tam 82 23
+musica fase15
+ambiente vale
+tom #c8e0d8
+entrada inicio 1.4 18 1
+entrada vela 36 18 1
+entrada volta 79 18 -1
+saida esquerda 15A volta
+saida direita 16A inicio 0 40 a15
+b 0 18 12 5
+b 17 16 7 7
+b 29 18 53 5
+b 12 22 5 1
+b 24 22 5 1
+e espinhos 12 22 largura=5
+e espinhos 24 22 largura=5
+p 19 11 3
+e holofote 20.5 11.6 angulo=90 varre=44 ciclo=4.5
+p 46 14 5
+p 58 14 5
+deco cerca 5 18
+deco algodao 21.6 16
+deco lampiao 42 18
+e luz 42 14.6 cor=#FFC878 raio=1.0 tremula=sim
+deco casa_c 54 18 z=-1
+deco lampiao 64.8 18
+e luz 64.8 14.6 cor=#FFC878 raio=1.0 tremula=sim
+deco bandeira_bigode 80 18
+e vilao 32 18 especie=espingarda
+e descanso 36 18 entrada=vela
+e arena 40 18 marca=a15 ondas=pistoleiro,escudo|atirador,dinamite|espingarda,escudo,pistoleiro|dinamite,atirador,espingarda

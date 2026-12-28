@@ -1,0 +1,33 @@
+# 05B · Passo do Assobio — tábuas ao vento e balsa suspensa
+id 05B
+nome Passo do Assobio
+tam 98 23
+musica fase05
+ambiente vento_sertao
+tom #dceafa
+entrada inicio 1.4 18 1
+entrada volta 95.6 15 -1
+saida esquerda 05A volta
+saida direita 06A inicio
+b 0 18 16 5
+p 19 17 5
+p 28 16 5
+p 37 15 5
+p 46 15 5
+b 54 15 12 8
+b 80 15 18 8
+e vento 0 0 de=17 ate=53 sentido=-1 forca=46
+e fita 13 18 comprimento=26 haste=38 sentido=-1
+e balsa 69 15 dx=8 ciclo=5
+e folego 74 11
+deco pinheiro 4 18
+deco lampiao 8 18
+e luz 8 14.6 cor=#FFBE78 raio=1.0 tremula=sim
+deco pinheiro 57 15
+deco pedra 63 15
+deco pinheiro 84 15
+deco pinheiro 91 15
+deco lampiao 94 15
+e luz 94 11.6 cor=#FFBE78 raio=1.0 tremula=sim
+e vilao 60 15 especie=faca
+e vilao 88 15 especie=faca

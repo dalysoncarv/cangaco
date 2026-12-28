@@ -1,0 +1,77 @@
+# 19A · A Torre do Cangaceiro — sete andares, um elevador de cada vez
+id 19A
+nome Sete Andares
+tam 40 92
+musica fase19
+ambiente vento_sertao
+tom #ffdcd0
+entrada inicio 4 88 1
+entrada vela 6 55 1
+entrada vela2 30 22 -1
+entrada volta 24 11 -1
+saida esquerda 18B volta 84 92
+saida cima 19B inicio 28 39
+b 0 88 40 4
+b 0 0 2 85
+b 38 0 2 88
+b 2 77 28 2
+b 11 66 27 2
+b 2 55 27 2
+b 11 44 27 2
+b 2 33 27 2
+b 11 22 27 2
+b 2 11 27 2
+e balsa 34 87 dy=-10 ciclo=6.5 dx=0 tipo=elevador
+p 3 74 4
+p 6 71 4
+p 3 68 5
+e balsa 31.2 65 dy=-5 ciclo=5 dx=0 tipo=elevador
+e balsa 35.4 55 dy=6 ciclo=5 dx=0 tipo=elevador
+p 3 52 3
+e telha 8.4 50
+p 5 47 4
+e balsa 34 43 dy=-10 ciclo=7 dx=0 tipo=elevador
+e mola 4.6 33 forca=500
+p 3 27 4
+p 7 24 3
+e balsa 35.4 21 dy=-10 ciclo=6.5 dx=0 tipo=elevador
+e balsa 31.2 10.6 dy=-12.4 ciclo=6.5 dx=0 tipo=elevador
+deco bandeira_bigode 12 88
+deco caixote 20 88
+deco barril 26 77
+deco fardo 5 77
+deco bandeira_bigode 18 66
+deco caixote 35 66
+deco barril 20 55
+deco bandeira_bigode 26 44
+deco fardo 34 44
+deco caixote 5.4 33 
+deco bandeira_bigode 16 33
+deco barril 14 22
+deco fardo 6 11
+deco bandeira_bigode 15 11
+e luz 9 84 cor=#FF9850 raio=1.1 tremula=sim
+e luz 14 73 cor=#FF9850 raio=1.1 tremula=sim
+e luz 28 62 cor=#FF9850 raio=1.1 tremula=sim
+e luz 12 51 cor=#FF9850 raio=1.1 tremula=sim
+e luz 28 40 cor=#FF9850 raio=1.1 tremula=sim
+e luz 12 29 cor=#FF9850 raio=1.1 tremula=sim
+e luz 28 18 cor=#FF9850 raio=1.1 tremula=sim
+e luz 12 7 cor=#FF9850 raio=1.1 tremula=sim
+e morador 9 88 quem=ronaldo fala=torre_ronaldo vira=-1
+e descanso 7 55 entrada=vela
+e descanso 30 22 entrada=vela2
+e vilao 13 77 especie=capuz
+e vilao 22 77 especie=escudo
+e vilao 17 66 especie=pistoleiro
+e vilao 26 66 especie=rifle
+e vilao 17 55 especie=espingarda
+e vilao 20 44 especie=escudo
+e vilao 30 44 especie=dinamite
+e vilao 12 33 especie=atirador
+e vilao 22 33 especie=capuz
+e vilao 19 22 especie=espingarda
+e vilao 11 11 especie=dinamite
+e vilao 21 11 especie=escudo
+e folego 5 63.5
+e folego 6 39.6

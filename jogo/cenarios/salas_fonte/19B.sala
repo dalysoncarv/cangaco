@@ -1,0 +1,27 @@
+# 19B · O Grande Sinal — a guarda do farol e as vilas que respondem
+id 19B
+nome O Grande Sinal
+tam 66 23
+musica fase19
+ambiente vento_sertao
+tom #ffdcd0
+entrada inicio 2 18 1
+entrada vela 3 18 1
+entrada volta 61 18 -1
+saida esquerda 19A volta
+saida direita 20A inicio 0 40 sinal_aceso
+b 0 18 66 5
+b 64 0 2 15
+e portao 64 18 marca=sinal_aceso altura=3
+p 15 15 4
+p 23 15 4
+e descanso 3 18 entrada=vela
+e arena 5 18 marca=a19 com_caminhao=nao ondas=escudo,pistoleiro|atirador,espingarda,escudo|dinamite,escudo,capuz
+deco bandeira_bigode 11 18
+deco bandeira_bigode 29 18
+deco caixote 39 18
+deco barril 41.4 18
+e luz 12 15 cor=#FF9850 raio=1.1 tremula=sim
+e luz 28 15 cor=#FF9850 raio=1.1 tremula=sim
+e farol 50 18
+deco bandeira_bigode 58 18

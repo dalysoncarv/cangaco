@@ -1,0 +1,51 @@
+[gd_resource type="SpriteFrames" format=3]
+
+[ext_resource type="Texture2D" path="res://cenarios/objetos/telha.png" id="1"]
+
+[sub_resource type="AtlasTexture" id="a_firme_0"]
+atlas = ExtResource("1")
+region = Rect2(0, 0, 34, 14)
+
+[sub_resource type="AtlasTexture" id="a_range_0"]
+atlas = ExtResource("1")
+region = Rect2(0, 14, 34, 14)
+
+[sub_resource type="AtlasTexture" id="a_range_1"]
+atlas = ExtResource("1")
+region = Rect2(34, 14, 34, 14)
+
+[sub_resource type="AtlasTexture" id="a_range_2"]
+atlas = ExtResource("1")
+region = Rect2(68, 14, 34, 14)
+
+[sub_resource type="AtlasTexture" id="a_range_3"]
+atlas = ExtResource("1")
+region = Rect2(102, 14, 34, 14)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("a_firme_0")
+}],
+"loop": false,
+"name": &"firme",
+"speed": 1.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("a_range_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("a_range_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("a_range_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("a_range_3")
+}],
+"loop": true,
+"name": &"range",
+"speed": 16.0
+}]

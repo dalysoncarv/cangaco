@@ -1,0 +1,49 @@
+{
+ "antonio": {
+  "nome": "Seu Antônio",
+  "titulo": "O Velho Contador",
+  "salas": [
+   "01A",
+   "02A"
+  ]
+ },
+ "maria": {
+  "nome": "Maria Bonita",
+  "titulo": "A Guerreira",
+  "salas": [
+   "02A",
+   "02C",
+   "03C"
+  ]
+ },
+ "ze": {
+  "nome": "Zé Pequeno",
+  "titulo": "O Moleque Esperto",
+  "salas": [
+   "02A"
+  ]
+ },
+ "padre": {
+  "nome": "Padre Cícero",
+  "titulo": "O Guia Espiritual",
+  "salas": [
+   "02D",
+   "02A"
+  ]
+ },
+ "celina": {
+  "nome": "Dona Celina",
+  "titulo": "A Curandeira",
+  "salas": [
+   "01D",
+   "02A"
+  ]
+ },
+ "ronaldo": {
+  "nome": "Ronaldo do Mel",
+  "titulo": "O Mercador",
+  "salas": [
+   "02A"
+  ]
+ }
+}

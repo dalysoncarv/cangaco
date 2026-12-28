@@ -1,0 +1,51 @@
+# 01B · Bomba Seca — primeira argola sobre bacia de areia com saída a pé; a trava dá um quarto de volta na roda
+id 01B
+nome Bomba Seca
+tam 92 23
+musica vento_na_lata
+ambiente vento_sertao
+tom #f2dccb
+entrada inicio 1.4 15 1
+entrada volta 89 11 -1
+saida esquerda 01A volta
+saida direita 01C inicio
+b 0 15 20 8
+b 20 18 10 5
+b 20 16 1 7
+b 21 17 1 6
+b 30 14 16 9
+b 46 4 3 7
+b 46 14 3 9
+b 49 14 10 9
+b 59 18 9 5
+b 59 16 1 7
+b 60 17 1 6
+b 68 11 24 12
+e argola 25.5 10.6
+e argola 64 9.6
+e dica 16.6 15 acoes=lenco texto=~LENÇO_·_mire_a_argola_de_latão largura=9
+e dica 25 18 acoes=lenco texto=~a_argola_brilha_quando_o_lenço_alcança largura=8
+deco placa 13 15
+deco mandacaru_a 4.6 15
+deco arbusto 7.6 15 vento=1
+deco palma 18 15
+deco pedra 27.6 18
+e catavento 35 14 quarto=bomba_solta
+deco bomba 38.4 14
+e mecanismo 41.4 14 tipo=trava marca=bomba_solta evento=bomba
+e dica 41.4 14 acoes=lenco texto=~chicotada_solta_a_trava largura=7 ate_marca=bomba_solta
+e portao 47 14 marca=bomba_solta altura=3
+deco lata 32.4 14 se=!agua
+deco lata_cheia 32.4 14 se=agua
+deco barril 44 14
+deco cerca 52 14
+deco mandacaru_b 55.4 14
+e fita 57.6 14 comprimento=18 haste=28
+deco pedra 66 18
+deco arbusto 62.5 18 vento=1
+deco mandacaru_a 72 11
+deco arbusto 75.6 11 vento=1
+deco caveira_boi 78.4 11
+deco cerca 83 11
+deco palma 87 11
+e bicho 80 11 especie=cabra de=74 ate=88

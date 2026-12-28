@@ -1,0 +1,86 @@
+[gd_resource type="SpriteFrames" format=3]
+
+[ext_resource type="Texture2D" path="res://personagens/animais/galinha.png" id="1"]
+
+[sub_resource type="AtlasTexture" id="a_andar_0"]
+atlas = ExtResource("1")
+region = Rect2(0, 0, 16, 14)
+
+[sub_resource type="AtlasTexture" id="a_andar_1"]
+atlas = ExtResource("1")
+region = Rect2(16, 0, 16, 14)
+
+[sub_resource type="AtlasTexture" id="a_andar_2"]
+atlas = ExtResource("1")
+region = Rect2(32, 0, 16, 14)
+
+[sub_resource type="AtlasTexture" id="a_andar_3"]
+atlas = ExtResource("1")
+region = Rect2(48, 0, 16, 14)
+
+[sub_resource type="AtlasTexture" id="a_repouso_0"]
+atlas = ExtResource("1")
+region = Rect2(0, 14, 16, 14)
+
+[sub_resource type="AtlasTexture" id="a_repouso_1"]
+atlas = ExtResource("1")
+region = Rect2(16, 14, 16, 14)
+
+[sub_resource type="AtlasTexture" id="a_repouso_2"]
+atlas = ExtResource("1")
+region = Rect2(32, 14, 16, 14)
+
+[sub_resource type="AtlasTexture" id="a_repouso_3"]
+atlas = ExtResource("1")
+region = Rect2(48, 14, 16, 14)
+
+[sub_resource type="AtlasTexture" id="a_repouso_4"]
+atlas = ExtResource("1")
+region = Rect2(64, 14, 16, 14)
+
+[sub_resource type="AtlasTexture" id="a_repouso_5"]
+atlas = ExtResource("1")
+region = Rect2(80, 14, 16, 14)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("a_andar_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("a_andar_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("a_andar_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("a_andar_3")
+}],
+"loop": true,
+"name": &"andar",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("a_repouso_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("a_repouso_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("a_repouso_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("a_repouso_3")
+}, {
+"duration": 1.0,
+"texture": SubResource("a_repouso_4")
+}, {
+"duration": 1.0,
+"texture": SubResource("a_repouso_5")
+}],
+"loop": true,
+"name": &"repouso",
+"speed": 4.0
+}]

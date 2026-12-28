@@ -1,0 +1,18 @@
+# gerado pelo editor ao importar
+jogo/.godot/
+# músicas grandes: ferramentas/som_v6.ps1 refaz todas a partir de fontes_de_audio/v6
+jogo/audio/musicas/*.wav
+# construções: o jogo pronto fica em Releases
+build/
+*.exe
+*.pck
+*.zip
+# música de terceiros nunca entra aqui
+*.mp3
+musicas_vila/
+# material de trabalho
+referencias/
+previas_fundo_*.png
+*.log
+__pycache__/
+ferramentas/godot/

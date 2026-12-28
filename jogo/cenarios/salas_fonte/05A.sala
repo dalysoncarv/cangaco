@@ -1,0 +1,43 @@
+# 05A · Serra Congelada — piso que escorrega; Maria entrega a Luger
+id 05A
+nome Serra Congelada
+tam 110 23
+musica fase05
+ambiente vento_sertao
+tom #dceafa
+entrada inicio 1.4 18 1
+entrada volta 107.6 18 -1
+saida esquerda 04B volta
+saida direita 05B inicio
+b 0 18 18 5
+b 18 16 8 7
+b 26 14 10 9
+b 41 14 10 9
+b 51 17 12 6
+b 70 16 14 7
+b 84 13 8 10
+b 92 18 18 5
+e espinhos 57 17 largura=2
+deco pinheiro 5 18
+deco pinheiro 9 18
+deco pedra 13 18
+deco pinheiro 21 16
+deco lampiao 28.4 14
+e luz 28.4 10.6 cor=#FFBE78 raio=1.1 tremula=sim
+deco pinheiro 43 14
+deco pedra 49 14
+deco pinheiro 53 17
+deco pinheiro 73 16
+deco pedra 79 16
+deco pinheiro 88 13
+deco pinheiro 95 18
+deco lampiao 102 18
+e luz 102 14.6 cor=#FFBE78 raio=1.0 tremula=sim
+deco pinheiro 105.6 18
+e fogueira 24 16
+e morador 31 14 quem=maria vira=-1
+e dica 44 14 acoes=atirar texto=~atirar_(vale_para_cima_e_na_diagonal) largura=6 condicao=luger
+e folego 66.5 11.4
+e vilao 47 14 especie=faca
+e vilao 77 16 especie=faca
+e vilao 99 18 especie=faca

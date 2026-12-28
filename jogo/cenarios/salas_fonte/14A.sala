@@ -1,0 +1,49 @@
+# 14A · Garganta dos Rifles — subida com dinamite vindo de cima
+id 14A
+nome Boca da Garganta
+tam 118 23
+musica fase14
+ambiente vento_sertao
+tom #fff0e0
+entrada inicio 1.4 18 1
+entrada volta 115 18 -1
+saida esquerda 13B volta
+saida direita 14B inicio
+b 0 18 14 5
+b 14 16 6 7
+b 20 13 8 10
+b 33 13 7 10
+b 40 16 10 7
+b 50 18 8 5
+b 63 16 7 7
+b 74 14 8 9
+b 86 12 7 11
+b 93 15 8 8
+b 101 18 17 5
+b 28 22 5 1
+b 58 22 5 1
+b 70 22 4 1
+b 82 22 4 1
+e espinhos 28 22 largura=5
+e espinhos 58 22 largura=5
+e espinhos 70 22 largura=4
+e espinhos 82 22 largura=4
+p 45 12 4
+e folego 72 10
+deco cartaz 8 18
+deco mandacaru_b 17 16
+deco caveira_boi 24 13
+deco pedra 36 13
+deco arbusto 47 16
+deco mandacaru_a 55 18
+deco arbusto 78 14
+deco bandeira_bigode 91 12
+deco pedra 97 15
+deco mandacaru_a 107 18
+e vilao 24 13 especie=dinamite
+e vilao 37 13 especie=atirador
+e vilao 53 18 especie=escudo
+e vilao 67 16 especie=pistoleiro
+e vilao 79 14 especie=dinamite
+e vilao 90 12 especie=atirador
+e vilao 110 18 especie=espingarda

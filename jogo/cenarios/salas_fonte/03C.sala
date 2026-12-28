@@ -1,0 +1,38 @@
+# 03C · Casa da Comporta — cobertura e tração diante do sentinela; Maria e o selo; descanso antes da porta
+id 03C
+nome Casa da Comporta
+tam 90 23
+musica pena_sobre_pedra
+ambiente vale
+tom #d6d0f2
+entrada inicio 1.4 18 1
+entrada volta 86 18 -1
+entrada vela 71 18 1
+saida esquerda 03B volta
+saida direita 03D inicio
+b 0 18 90 5
+c 19 16 2 2
+c 31 16 2 2
+frente cobertura 20 18
+frente cobertura 32 18
+b 44 11 3 7
+p 47 14 3
+e sentinela 38 18 de=34 ate=42
+e argola 41.4 9
+e dica 36 18 acoes=pular,+,lenco texto=~a_argola_passa_por_cima_do_muro largura=9
+deco cristal 5 18
+e luz 5 17.4 cor=#C771F5 raio=0.8
+deco bandeira 14 18
+deco arbusto 11 18 vento=1
+deco aviso 27 18
+deco cristal 25 18
+e luz 25 17.4 cor=#8198DA raio=0.8
+e fogueira 54 18
+e npc 59.6 18 quem=maria de=57 ate=62 vira=-1
+deco caixote 64 18
+deco barril 66 18
+e descanso 71 18 entrada=vela
+deco bandeira 77 18
+deco comporta_moldura 84 18
+e luz 80 14.6 cor=#E86B3D raio=1 tremula=sim
+deco lampiao 80 18

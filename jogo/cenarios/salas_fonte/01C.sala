@@ -1,0 +1,57 @@
+# 01C · Cerca de Espinho — dash entre apoios, mandacaru, caminho alto com a moeda de feira, porteira
+id 01C
+nome Cerca de Espinho
+tam 110 23
+musica vento_na_lata
+ambiente vento_sertao
+tom #efd3c4
+entrada inicio 1.4 16 1
+entrada volta 107 15 -1
+saida esquerda 01B volta
+saida direita 01D inicio
+b 0 16 16 7
+b 16 19 7 4
+b 16 17 1 6
+b 22 17 1 6
+b 23 16 14 7
+b 37 20 7 3
+b 44 16 10 7
+b 54 14 6 9
+b 60 16 20 7
+b 80 14 8 9
+b 88 20 5 3
+b 93 15 17 8
+p 60 12 4
+p 65 10 4
+p 71 10 4
+e espinhos 37 20 largura=7
+e espinhos 88 20 largura=5
+e dica 12 16 acoes=dash texto=~DASH_·_a_estrela_acesa_mostra_a_carga largura=10
+e dica 33.4 16 acoes=pular,+,dash texto=~atravesse_a_cerca largura=6
+e mandacaru 31.4 16 alcance=130
+e dica 26 16 acoes=lenco texto=~bata_quando_a_flor_abrir largura=5
+e mandacaru 71 16
+e coletavel 67 9 tipo=moeda marca=moeda_feira
+e fita 62 12 comprimento=16 haste=24
+deco cerca 3 16
+deco cerca 5.6 16
+deco arbusto 9 16 vento=1
+deco palma 13.6 16
+deco pedra 20.6 19
+deco caveira_boi 25 16
+deco arbusto 35 16 vento=1
+deco mandacaru_b 47 16
+deco cerca 50.6 16
+deco palma 56.6 14
+deco mandacaru_a 63.6 16
+deco arbusto 66 16 vento=1
+deco cerca 76 16
+deco cerca 78.6 16
+deco mandacaru_b 82.6 14
+deco pedra 85.6 14
+e fita 87 14 comprimento=18 haste=28
+deco portao 99.5 15
+deco cerca 97.4 15
+deco cerca 102.6 15
+deco juazeiro 105.6 15 vento=1.4
+deco arbusto 94.8 15 vento=1

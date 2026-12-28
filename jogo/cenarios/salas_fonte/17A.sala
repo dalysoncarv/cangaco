@@ -1,0 +1,51 @@
+# 17A · Montanha Solitária — degraus de luz e vento que muda de lado
+id 17A
+nome Degraus de Luz
+tam 128 23
+musica fase17
+ambiente vento_sertao
+tom #dce8ff
+entrada inicio 1.4 18 1
+entrada vela 60 14 1
+entrada volta 125 16 -1
+saida esquerda 10A volta
+saida direita 17B inicio
+b 0 18 14 5
+b 14 16 7 7
+b 34 14 10 9
+b 49 16 8 7
+b 57 14 8 9
+b 83 13 9 10
+b 92 15 6 8
+b 104 16 8 7
+b 118 16 10 7
+e plataforma_luz 25.5 15
+e plataforma_luz 31 14 fase=0.5
+e folego 46.5 11
+e plataforma_luz 69.5 13
+e plataforma_luz 75 12 fase=0.5
+e plataforma_luz 80.4 13
+e plataforma_luz 101 14
+e plataforma_luz 115 15 fase=0.3
+e vento 0 0 alterna=sim forca=58 de=44 ate=100 calmaria=2.2 duracao=1.3
+deco cruzeiro 5 18
+deco pinheiro 11 18
+deco pinheiro 37 14
+deco cruzeiro 42 14
+deco pinheiro 51 16
+deco pinheiro 63.4 14
+deco cruzeiro 90 13
+deco pinheiro 95 15
+deco arbusto 106 16
+deco pinheiro 110 16
+deco cruzeiro 122 16
+deco bandeirinhas 63 9 pendura
+e morador 8 18 quem=padre fala=serra_padre vira=-1
+e dica 19 16 texto=~os_degraus_piscam_antes_de_sumir largura=5
+e descanso 60 14 entrada=vela
+e vilao 40 14 especie=vulto
+e vilao 54 16 especie=escudo
+e vilao 88 13 especie=rifle
+e vilao 95 15 especie=alma
+e vilao 109 16 especie=capuz
+e coletavel 75 8.6 tipo=coracao

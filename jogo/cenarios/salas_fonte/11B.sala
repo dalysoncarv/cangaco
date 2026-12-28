@@ -1,0 +1,32 @@
+# 11B · Rua da Igreja — primeira barricada do bando
+id 11B
+nome Rua da Igreja
+tam 78 23
+musica fase11
+ambiente feira
+tom #c4bce0
+entrada inicio 1.4 18 1
+entrada vela 32 18 1
+entrada volta 75 18 -1
+saida esquerda 11A volta
+saida direita 12A inicio 0 40 a11
+b 0 18 78 5
+b 8 15 5 3
+b 17 13 6 5
+p 25 13 4
+deco igreja 5 18 z=-1
+deco cartaz 14.6 18
+deco barril 20 13
+deco lampiao 11 15
+e luz 11 11.6 raio=0.9 tremula=sim
+e vilao 19 13 especie=pistoleiro
+e vilao 27 18 especie=escudo
+e descanso 32 18 entrada=vela
+deco casa_a 45 18 z=-1
+deco lampiao 53 18
+e luz 53 14.6 raio=1.0 tremula=sim
+deco casa_b 58 18 z=-1
+deco bandeira_bigode 76 18
+p 44 14 4
+p 55 14 4
+e arena 36 18 marca=a11 ondas=pistoleiro,pistoleiro|escudo,pistoleiro|pistoleiro,espingarda,pistoleiro

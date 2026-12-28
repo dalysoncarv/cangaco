@@ -1,0 +1,42 @@
+# 07B · Calabouço de Farinha — balsa sobre espinhos e corredor de sentinelas
+id 07B
+nome Calabouço de Farinha
+tam 98 23
+musica fase07
+ambiente vento_sertao
+tom #ecccc4
+entrada inicio 1.4 18 1
+entrada volta 95.6 18 -1
+saida esquerda 07A volta
+saida direita 08A inicio
+b 0 18 14 5
+b 14 22 20 1
+b 34 18 26 5
+b 45 15 4 3
+b 60 15 12 8
+b 72 22 7 1
+b 79 18 19 5
+b 34 0 38 7
+p 29 15 4
+e balsa 17 17 dx=7 ciclo=5
+e espinhos 14 22 largura=20
+e espinhos 72 22 largura=7
+e folego 75.5 12
+deco bandeira 4 18
+deco barril 9 18
+deco lampiao 11 18
+e luz 11 14.6 cor=#FF9050 raio=1.0 tremula=sim
+deco lampiao 36.4 18
+e luz 36.4 14.6 cor=#FF9050 raio=1.0 tremula=sim
+deco caixote 43 18
+deco barril 51 18
+deco lampiao 57 18
+e luz 57 14.6 cor=#FF9050 raio=1.0 tremula=sim
+deco bandeira 63 15
+deco bandeira 82 18
+deco lampiao 91 18
+e luz 91 14.6 cor=#FF9050 raio=1.0 tremula=sim
+e vilao 40 18 especie=vermelho
+e vilao 54 18 especie=vermelho
+e vilao 67 15 especie=rifle
+e vilao 87 18 especie=vermelho

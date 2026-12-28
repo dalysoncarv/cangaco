@@ -1,0 +1,22 @@
+# 20B · O Fim do Sertão — o Senhor do Deserto e as três comportas
+id 20B
+nome O Fim do Sertão
+tam 40 23
+musica fase20
+ambiente vento_sertao
+tom #ffd8c8
+entrada inicio 2.4 18 1
+saida esquerda 20A volta
+saida direita 20C volta 0 40 chefao_senhor
+b 0 18 40 5
+b 0 0 2 14
+b 38 0 2 14
+e portao 38 18 marca=chefao_senhor altura=4
+p 3 13 4
+p 9 15 4
+p 27 15 4
+e comporta 11 18 marca=chefao_senhor
+e comporta 20 18 marca=chefao_senhor
+e comporta 29 18 marca=chefao_senhor
+e vento 0 0 calmaria=99999 aviso=1.1 duracao=2.0 forca=72
+e senhor 27 18

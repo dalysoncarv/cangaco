@@ -1,0 +1,55 @@
+# 01A · Laje das Cabras — corrida, salto entre lajes, cata-vento parado apesar do vento, Seu Antônio
+id 01A
+nome Laje das Cabras
+tam 100 23
+musica vento_na_lata
+ambiente vento_sertao
+tom #f2dccb
+entrada inicio 11 17 1
+entrada volta 97 17 -1
+saida direita 01B inicio
+b 0 17 18 6
+b 18 19 3 4
+b 21 17 10 6
+b 31 15 8 8
+b 39 13 7 10
+b 46 15 3 8
+b 49 13 12 10
+b 61 17 4 6
+b 65 15 14 8
+b 79 17 21 6
+e catavento 5.2 17 quarto=bomba_solta
+deco cerca 1.5 17
+deco pedra 16 17
+deco arbusto 13.6 17 vento=1
+deco lata 8 17 se=!agua
+deco lata_cheia 8 17 se=agua
+deco mandacaru_b 24 17
+deco palma 26.8 17
+deco mandacaru_a 29.4 17
+deco arbusto 33 15 vento=1
+deco caveira_boi 36.6 15
+deco mandacaru_a 43 13
+deco palma 45 13
+deco cerca 51 13
+deco cerca 53.6 13
+deco juazeiro 57.4 13 vento=1.4
+deco mandacaru_b 67 15
+deco arbusto 70 15 vento=1
+deco pedra 73.4 15
+deco cerca 77 15
+deco mandacaru_a 82 17
+deco casa_b 90.5 17
+deco palma 95.4 17
+deco pedra 86 17
+e fita 17.4 17 comprimento=22 haste=34
+e fita 47.4 15 comprimento=18 haste=26
+e dica 11.5 17 acoes=esquerda,direita texto=~ANDAR largura=9
+e dica 18.6 17 acoes=pular texto=~PULAR_·_segure_para_ir_mais_alto largura=6
+e dica 33 15 acoes=pular texto=~toque_curto,_pulo_curto largura=8
+e bicho 55 13 especie=cabra de=50 ate=60 cruza=sim
+e bicho 70 15 especie=cabra de=66 ate=77
+e bicho 72.4 15 especie=cabra de=66 ate=77
+e npc 88 17 quem=antonio de=86 ate=90 vira=-1 condicao=!sino
+e npc 88 17 quem=antonio de=86 ate=90 vira=-1 condicao=agua
+frente arbusto 63 17.2 vento=1

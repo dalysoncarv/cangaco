@@ -1,0 +1,24 @@
+# 09B · Praça da Raiz — duelo com o Mandacaru-Rei
+id 09B
+nome Praça da Raiz
+tam 40 23
+musica fase09
+ambiente vale
+tom #e2d0e8
+entrada inicio 2.4 18 1
+entrada volta 36 18 -1
+saida esquerda 09A volta
+saida direita 10A inicio 0 40 chefao_mandacaru
+b 0 18 40 5
+b 0 0 2 14
+b 38 0 2 15
+p 8 15 4
+p 28 15 4
+e portao 38 18 marca=chefao_mandacaru altura=3
+deco coluna 5 18
+deco coluna 35 18
+deco velas 13 18
+e luz 13 17 cor=#FFBE78 raio=0.9 tremula=sim
+deco velas 26 18
+e luz 26 17 cor=#FFBE78 raio=0.9 tremula=sim
+e chefao 30 18 tipo=mandacaru

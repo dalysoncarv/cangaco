@@ -1,0 +1,30 @@
+# 12B · Lajedo do Boi — segunda barricada
+id 12B
+nome Lajedo do Boi
+tam 80 23
+musica fase12
+ambiente vento_sertao
+tom #fff0dc
+entrada inicio 1.4 18 1
+entrada vela 34 18 1
+entrada volta 77 18 -1
+saida esquerda 12A volta
+saida direita 13A inicio 0 40 a12
+b 0 18 13 5
+b 19 16 8 7
+b 32 18 48 5
+b 13 22 6 1
+b 27 22 5 1
+e espinhos 13 22 largura=6
+e espinhos 27 22 largura=5
+b 47 15 4 3
+b 57 15 4 3
+deco juazeiro 6 18
+deco pedra 23 16
+deco mandacaru_b 41 18
+deco caveira_boi 49 15
+deco arbusto 59 15
+deco mandacaru_a 78.4 18
+e vilao 24 16 especie=espingarda
+e descanso 34 18 entrada=vela
+e arena 38 18 marca=a12 ondas=pistoleiro,atirador|escudo,espingarda|dinamite,pistoleiro,escudo

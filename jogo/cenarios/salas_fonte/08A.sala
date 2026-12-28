@@ -1,0 +1,44 @@
+# 08A · Deserto Ardente — fuzileiros marcam a linha antes do tiro
+id 08A
+nome Deserto Ardente
+tam 116 23
+musica fase08
+ambiente vento_sertao
+tom #f8e0c4
+entrada inicio 1.4 18 1
+entrada volta 113.6 17 -1
+saida esquerda 07B volta
+saida direita 08B inicio
+b 0 18 22 5
+b 27 16 12 7
+b 39 13 8 10
+b 47 17 14 6
+b 68 17 48 6
+p 80 12 5
+p 88 11 5
+p 96 12 5
+e mola 76 17 forca=470
+e folego 64.5 12
+e folego 90.5 8.6
+deco mandacaru_a 5 18
+deco caveira_boi 13 18
+deco cerca 18 18
+deco mandacaru_b 30 16
+deco pedra 41 13
+deco mandacaru_a 44.4 13
+deco caveira_boi 50 17
+deco palma 58 17
+deco mandacaru_a 71 17
+deco cerca 82 17
+deco caveira_boi 94 17
+deco mandacaru_b 108 17
+deco lampiao 111 17
+e luz 111 13.6 raio=1.0 tremula=sim
+e morador 9 18 quem=ronaldo
+e bicho 15 18 especie=galinha de=12 ate=20
+e bicho 17 18 especie=galinha de=12 ate=20
+e bicho 86 17 especie=cabra de=80 ate=90
+e descanso 104 17 entrada=volta
+e vilao 35 16 especie=rifle
+e vilao 55 17 especie=rifle
+e vilao 92 17 especie=rifle

@@ -1,0 +1,79 @@
+[gd_resource type="SpriteFrames" format=3]
+
+[ext_resource type="Texture2D" path="res://cenarios/objetos/sino.png" id="1"]
+
+[sub_resource type="AtlasTexture" id="a_parado_0"]
+atlas = ExtResource("1")
+region = Rect2(0, 0, 48, 44)
+
+[sub_resource type="AtlasTexture" id="a_toca_0"]
+atlas = ExtResource("1")
+region = Rect2(0, 44, 48, 44)
+
+[sub_resource type="AtlasTexture" id="a_toca_1"]
+atlas = ExtResource("1")
+region = Rect2(48, 44, 48, 44)
+
+[sub_resource type="AtlasTexture" id="a_toca_2"]
+atlas = ExtResource("1")
+region = Rect2(96, 44, 48, 44)
+
+[sub_resource type="AtlasTexture" id="a_toca_3"]
+atlas = ExtResource("1")
+region = Rect2(144, 44, 48, 44)
+
+[sub_resource type="AtlasTexture" id="a_toca_4"]
+atlas = ExtResource("1")
+region = Rect2(192, 44, 48, 44)
+
+[sub_resource type="AtlasTexture" id="a_toca_5"]
+atlas = ExtResource("1")
+region = Rect2(240, 44, 48, 44)
+
+[sub_resource type="AtlasTexture" id="a_toca_6"]
+atlas = ExtResource("1")
+region = Rect2(288, 44, 48, 44)
+
+[sub_resource type="AtlasTexture" id="a_toca_7"]
+atlas = ExtResource("1")
+region = Rect2(336, 44, 48, 44)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("a_parado_0")
+}],
+"loop": false,
+"name": &"parado",
+"speed": 1.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("a_toca_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("a_toca_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("a_toca_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("a_toca_3")
+}, {
+"duration": 1.0,
+"texture": SubResource("a_toca_4")
+}, {
+"duration": 1.0,
+"texture": SubResource("a_toca_5")
+}, {
+"duration": 1.0,
+"texture": SubResource("a_toca_6")
+}, {
+"duration": 1.0,
+"texture": SubResource("a_toca_7")
+}],
+"loop": true,
+"name": &"toca",
+"speed": 10.0
+}]

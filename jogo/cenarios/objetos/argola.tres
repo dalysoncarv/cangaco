@@ -1,0 +1,100 @@
+[gd_resource type="SpriteFrames" format=3]
+
+[ext_resource type="Texture2D" path="res://cenarios/objetos/argola.png" id="1"]
+
+[sub_resource type="AtlasTexture" id="a_normal_0"]
+atlas = ExtResource("1")
+region = Rect2(0, 0, 28, 28)
+
+[sub_resource type="AtlasTexture" id="a_normal_1"]
+atlas = ExtResource("1")
+region = Rect2(28, 0, 28, 28)
+
+[sub_resource type="AtlasTexture" id="a_normal_2"]
+atlas = ExtResource("1")
+region = Rect2(56, 0, 28, 28)
+
+[sub_resource type="AtlasTexture" id="a_normal_3"]
+atlas = ExtResource("1")
+region = Rect2(84, 0, 28, 28)
+
+[sub_resource type="AtlasTexture" id="a_normal_4"]
+atlas = ExtResource("1")
+region = Rect2(112, 0, 28, 28)
+
+[sub_resource type="AtlasTexture" id="a_normal_5"]
+atlas = ExtResource("1")
+region = Rect2(140, 0, 28, 28)
+
+[sub_resource type="AtlasTexture" id="a_alvo_0"]
+atlas = ExtResource("1")
+region = Rect2(0, 28, 28, 28)
+
+[sub_resource type="AtlasTexture" id="a_alvo_1"]
+atlas = ExtResource("1")
+region = Rect2(28, 28, 28, 28)
+
+[sub_resource type="AtlasTexture" id="a_alvo_2"]
+atlas = ExtResource("1")
+region = Rect2(56, 28, 28, 28)
+
+[sub_resource type="AtlasTexture" id="a_alvo_3"]
+atlas = ExtResource("1")
+region = Rect2(84, 28, 28, 28)
+
+[sub_resource type="AtlasTexture" id="a_alvo_4"]
+atlas = ExtResource("1")
+region = Rect2(112, 28, 28, 28)
+
+[sub_resource type="AtlasTexture" id="a_alvo_5"]
+atlas = ExtResource("1")
+region = Rect2(140, 28, 28, 28)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("a_normal_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("a_normal_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("a_normal_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("a_normal_3")
+}, {
+"duration": 1.0,
+"texture": SubResource("a_normal_4")
+}, {
+"duration": 1.0,
+"texture": SubResource("a_normal_5")
+}],
+"loop": true,
+"name": &"normal",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("a_alvo_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("a_alvo_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("a_alvo_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("a_alvo_3")
+}, {
+"duration": 1.0,
+"texture": SubResource("a_alvo_4")
+}, {
+"duration": 1.0,
+"texture": SubResource("a_alvo_5")
+}],
+"loop": true,
+"name": &"alvo",
+"speed": 12.0
+}]

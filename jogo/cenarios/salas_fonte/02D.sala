@@ -1,0 +1,45 @@
+# 02D · Sino Mudo — subir por duas paredes e puxar a corda de serviço; o eco vem do vale
+id 02D
+nome Sino Mudo
+tam 52 46
+musica peso_de_mel
+ambiente vento_sertao
+tom #dcc8e2
+entrada inicio 1.4 42 1
+entrada volta 49.6 42 -1
+entrada vela 45 42 1
+saida esquerda 02C volta
+saida direita 03A inicio
+b 0 42 52 4
+c 26 18 4 20
+c 34 10 3 28
+c 14 18 12 2
+p 30 35 4
+p 30 28 4
+p 30 22 4
+deco igreja 9 42
+deco velas 14.6 42
+e luz 14.6 40.6 raio=0.7 tremula=sim
+e npc 17 42 quem=padre de=15 ate=20 vira=-1
+deco lampiao 23 42
+e luz 23 38.6 raio=1 tremula=sim
+e dica 28 42 acoes=pular texto=~suba_de_uma_parede_à_outra largura=8 ate_marca=sino
+deco campanario 18 18
+e sino 18 14.8 marca=sino
+p 20 12 4
+e mecanismo 22.6 17.8 tipo=corda marca=sino evento=sino
+e luz 22.6 14 raio=0.8 cor=#C771F5
+e dica 23 18 acoes=lenco texto=~puxe_a_corda_de_serviço largura=6 ate_marca=sino
+e fita 15 18 comprimento=16 haste=24
+e portao 35 42 marca=sino altura=4
+deco cerca 40 42
+e descanso 45 42 entrada=vela
+deco mandacaru_b 42.4 42
+deco placa 48.4 42
+frente janela_verde 28 33
+frente janela_verde_f 28 27
+frente janela_verde 28 24
+frente janela_verde_f 35.5 33
+frente janela_verde 35.5 26
+frente janela_verde 35.5 17
+frente arco 35.5 38.8

@@ -1,0 +1,840 @@
+{
+ "npcs": {
+  "antonio": [
+   {
+    "id": "antonio_pedras",
+    "salas": [
+     "01A"
+    ],
+    "se": "!agua",
+    "uma_vez": true,
+    "linhas": [
+     [
+      "antonio",
+      "Olhe onde pisa, menino. Essa pedrinha aí é a casa do Zé."
+     ],
+     [
+      "severino",
+      "Isso é um mapa?"
+     ],
+     [
+      "antonio",
+      "É o caminho da água. Eu era da tua altura quando cavaram isso aqui. Meu serviço era levar água pra quem cavava."
+     ],
+     [
+      "severino",
+      "E quem levava pro senhor?"
+     ],
+     [
+      "antonio",
+      "Tua mãe. Derramava a metade pra ver se nascia rio."
+     ],
+     [
+      "antonio",
+      "A bomba travou logo adiante. O vento sopra e o cata-vento não gira. Alguém botou uma trava onde não tinha."
+     ]
+    ]
+   },
+   {
+    "id": "antonio_pedras_2",
+    "salas": [
+     "01A"
+    ],
+    "se": "!agua",
+    "linhas": [
+     [
+      "antonio",
+      "Cada pedra é uma casa que ajudou a cavar. Falta pedra, viu? Não falta casa."
+     ]
+    ]
+   },
+   {
+    "id": "antonio_pedras_fim",
+    "salas": [
+     "01A"
+    ],
+    "se": "agua",
+    "linhas": [
+     [
+      "antonio",
+      "Ouviu a lata enchendo? Botei uma pedra nova no mapa. É a casa da tua mãe."
+     ],
+     [
+      "severino",
+      "Ficou bem na beira do canal."
+     ],
+     [
+      "antonio",
+      "Onde ela sempre quis."
+     ]
+    ]
+   },
+   {
+    "id": "antonio_feira",
+    "salas": [
+     "02A"
+    ],
+    "se": "sino & !agua",
+    "uma_vez": true,
+    "linhas": [
+     [
+      "antonio",
+      "Tô ensinando a meninada a desenhar o canal. Ouviu o sino? Fazia ano que ele não abria a boca."
+     ],
+     [
+      "severino",
+      "O eco voltou do vale."
+     ],
+     [
+      "antonio",
+      "Então a comporta é lá. Ferro responde ferro."
+     ]
+    ]
+   },
+   {
+    "id": "antonio_feira_2",
+    "salas": [
+     "02A"
+    ],
+    "se": "!agua",
+    "linhas": [
+     [
+      "antonio",
+      "O desenho vai da serra até a feira. O pedaço do meio ninguém lembra. Ou ninguém quer lembrar."
+     ]
+    ]
+   },
+   {
+    "id": "antonio_feira_fim",
+    "salas": [
+     "02A"
+    ],
+    "se": "agua",
+    "linhas": [
+     [
+      "antonio",
+      "Tá vendo essa pedra branca? Marca a casa da tua mãe. Agora o mapa tem começo."
+     ],
+     [
+      "severino",
+      "E o fim?"
+     ],
+     [
+      "antonio",
+      "O fim a gente anda até achar."
+     ]
+    ]
+   }
+  ],
+  "maria": [
+   {
+    "id": "maria_toldo",
+    "salas": [
+     "02A"
+    ],
+    "se": "!agua",
+    "uma_vez": true,
+    "linhas": [
+     [
+      "maria",
+      "Segura essa ponta um instante. Pronto. Toldo frouxo é convite pro vento levar a banca."
+     ],
+     [
+      "severino",
+      "Você vai ficar pra feira?"
+     ],
+     [
+      "maria",
+      "Vou ficar pra ronda. Puseram homem armado no beco da bica. Bica seca com vigia. Me diga se isso tem sentido."
+     ]
+    ]
+   },
+   {
+    "id": "maria_toldo_2",
+    "salas": [
+     "02A"
+    ],
+    "se": "!agua",
+    "linhas": [
+     [
+      "maria",
+      "O beco fica depois dos telhados. Passe por cima, que por baixo eles contam os passos."
+     ]
+    ]
+   },
+   {
+    "id": "maria_beco",
+    "salas": [
+     "02C"
+    ],
+    "se": "!valvula_bica",
+    "linhas": [
+     [
+      "maria",
+      "Olhe a mão dele, Severino. Quando procura cartucho no bolso é que esquece de olhar pra rua."
+     ],
+     [
+      "severino",
+      "E se ele me vir?"
+     ],
+     [
+      "maria",
+      "Aí você já devia estar do outro lado."
+     ]
+    ]
+   },
+   {
+    "id": "maria_beco_2",
+    "salas": [
+     "02C"
+    ],
+    "linhas": [
+     [
+      "maria",
+      "Uma válvula aberta e já tem gente na janela. Vá pela igreja. O padre sabe de um barulho que eu não sei."
+     ]
+    ]
+   },
+   {
+    "id": "maria_selo",
+    "salas": [
+     "03C"
+    ],
+    "se": "!coronel_vencido",
+    "uma_vez": true,
+    "linhas": [
+     [
+      "maria",
+      "Achei isto na corrente da porta. O mesmo ferro que carimba os recibos da feira."
+     ],
+     [
+      "severino",
+      "É do Coronel."
+     ],
+     [
+      "maria",
+      "O selo é. A ordem, eu duvido. Ele estala a língua antes de atirar e bate a bota antes de correr. Homem que avisa tanto não manda sozinho."
+     ]
+    ]
+   },
+   {
+    "id": "maria_selo_2",
+    "salas": [
+     "03C"
+    ],
+    "se": "!coronel_vencido",
+    "linhas": [
+     [
+      "maria",
+      "Bala reta, você se abaixa atrás da pedra. Se ele vier correndo, suba. Batente não perdoa pressa."
+     ]
+    ]
+   },
+   {
+    "id": "maria_selo_3",
+    "salas": [
+     "03C"
+    ],
+    "linhas": [
+     [
+      "maria",
+      "Guardei o selo. Tem cópia dele rodando por aí, e eu vou atrás de quem copiou."
+     ]
+    ]
+   },
+   {
+    "id": "maria_fim",
+    "salas": [
+     "02A"
+    ],
+    "se": "agua",
+    "linhas": [
+     [
+      "maria",
+      "Hoje o toldo é só pra fazer sombra. Já tinha esquecido como é."
+     ],
+     [
+      "severino",
+      "E o selo?"
+     ],
+     [
+      "maria",
+      "Tem cópia demais pra um Coronel só. Tem oficina de carimbo em algum lugar vermelho."
+     ]
+    ]
+   }
+  ],
+  "ze": [
+   {
+    "id": "ze_pedido",
+    "salas": [
+     "02A"
+    ],
+    "se": "!matriz_encontrada",
+    "uma_vez": true,
+    "marcar": [
+     "missao_ze"
+    ],
+    "linhas": [
+     [
+      "ze",
+      "Juro que subi só pra buscar a pipa. O telhado é que resolveu descer comigo."
+     ],
+     [
+      "severino",
+      "E a matriz?"
+     ],
+     [
+      "ze",
+      "Ficou na única telha que não cantou."
+     ],
+     [
+      "ze",
+      "Se você achar, eu imprimo na hora. Já tô com tinta no dedo, olha."
+     ]
+    ]
+   },
+   {
+    "id": "ze_pedido_2",
+    "salas": [
+     "02A"
+    ],
+    "se": "!matriz_encontrada",
+    "linhas": [
+     [
+      "ze",
+      "Telha solta range. A que ficou quieta é a que tem coisa embaixo. Fica parado em cima dela um tiquinho."
+     ]
+    ]
+   },
+   {
+    "id": "ze_entrega",
+    "salas": [
+     "02A"
+    ],
+    "se": "matriz_encontrada & !matriz_entregue & missao_ze",
+    "marcar": [
+     "matriz_entregue",
+     "chapeu_ouro"
+    ],
+    "evento": "entregar_matriz",
+    "linhas": [
+     [
+      "ze",
+      "Você achou! Espera, não respira em cima que borra."
+     ],
+     [
+      "ze",
+      "Olhe o nome saindo no papel! Vó dizia que a rua tinha nome de gente."
+     ],
+     [
+      "severino",
+      "Rua Joana Cavadeira."
+     ],
+     [
+      "ze",
+      "Toma. Era do meu tio. O pesponto é dourado, mas as estrelas são iguais às tuas."
+     ],
+     [
+      "ze",
+      "Ah, e tem uma escada atrás da casa caiada. A tranca fica do lado de cima do telhado."
+     ]
+    ]
+   },
+   {
+    "id": "ze_entrega_direta",
+    "salas": [
+     "02A"
+    ],
+    "se": "matriz_encontrada & !matriz_entregue",
+    "marcar": [
+     "missao_ze",
+     "matriz_entregue",
+     "chapeu_ouro"
+    ],
+    "evento": "entregar_matriz",
+    "linhas": [
+     [
+      "ze",
+      "Essa matriz aí na tua mão... eu ia te pedir pra procurar!"
+     ],
+     [
+      "severino",
+      "Estava na telha que não cantou."
+     ],
+     [
+      "ze",
+      "Olhe o nome saindo no papel! Vó dizia que a rua tinha nome de gente."
+     ],
+     [
+      "severino",
+      "Rua Joana Cavadeira."
+     ],
+     [
+      "ze",
+      "Toma, era do meu tio. Pesponto dourado. E tem uma escada atrás da casa caiada, a tranca fica por cima."
+     ]
+    ]
+   },
+   {
+    "id": "ze_depois",
+    "salas": [
+     "02A"
+    ],
+    "se": "matriz_entregue & !agua",
+    "linhas": [
+     [
+      "ze",
+      "Já imprimi sete. Dona Celina pregou um na porta e ficou olhando um tempão."
+     ]
+    ]
+   },
+   {
+    "id": "ze_fim_nome",
+    "salas": [
+     "02A"
+    ],
+    "se": "agua & matriz_entregue",
+    "linhas": [
+     [
+      "ze",
+      "A placa da rua tá pronta! JOANA CAVADEIRA, com a tinta ainda molhada."
+     ],
+     [
+      "severino",
+      "E a pipa?"
+     ],
+     [
+      "ze",
+      "Que pipa?"
+     ]
+    ]
+   },
+   {
+    "id": "ze_fim",
+    "salas": [
+     "02A"
+    ],
+    "se": "agua",
+    "linhas": [
+     [
+      "ze",
+      "Tem água na bica! Botei um barquinho de telha pra correr nela."
+     ],
+     [
+      "ze",
+      "A rua ainda tá sem nome. A matriz deve continuar lá em cima."
+     ]
+    ]
+   }
+  ],
+  "padre": [
+   {
+    "id": "padre_sino",
+    "salas": [
+     "02D"
+    ],
+    "se": "!sino",
+    "linhas": [
+     [
+      "padre",
+      "Levaram o badalo na noite em que fecharam a bica."
+     ],
+     [
+      "severino",
+      "Pra ninguém chamar o povo?"
+     ],
+     [
+      "padre",
+      "Pra ninguém ouvir o ferro batendo debaixo da igreja."
+     ],
+     [
+      "padre",
+      "A corda de serviço ainda está lá em cima. As paredes são estreitas. Quem tem perna nova sobe."
+     ]
+    ]
+   },
+   {
+    "id": "padre_eco",
+    "salas": [
+     "02D"
+    ],
+    "se": "sino & !agua",
+    "linhas": [
+     [
+      "padre",
+      "Ouviu? O sino bateu aqui e o vale respondeu em ferro. É lá que está fechado."
+     ],
+     [
+      "severino",
+      "O senhor acende uma vela?"
+     ],
+     [
+      "padre",
+      "Já acendi. Descanse perto dela antes de ir."
+     ]
+    ]
+   },
+   {
+    "id": "padre_fim",
+    "salas": [
+     "02D",
+     "02A"
+    ],
+    "se": "agua",
+    "linhas": [
+     [
+      "padre",
+      "Hoje toquei o sino sem motivo. Vieram todos assim mesmo."
+     ],
+     [
+      "severino",
+      "E a igreja?"
+     ],
+     [
+      "padre",
+      "O chão parou de bater. Agora corre."
+     ]
+    ]
+   }
+  ],
+  "celina": [
+   {
+    "id": "celina_terra",
+    "salas": [
+     "01D"
+    ],
+    "se": "!agua",
+    "uma_vez": true,
+    "marcar": [
+     "celina_falou"
+    ],
+    "evento": "cura",
+    "linhas": [
+     [
+      "celina",
+      "Cheire essa terra."
+     ],
+     [
+      "severino",
+      "Está molhada por baixo."
+     ],
+     [
+      "celina",
+      "Pois é. Tem água passando por nós sem pedir licença."
+     ],
+     [
+      "celina",
+      "A vila é pra lá, descendo a cerca. Deixe eu ver esse joelho antes."
+     ]
+    ]
+   },
+   {
+    "id": "celina_terra_2",
+    "salas": [
+     "01D"
+    ],
+    "se": "!agua",
+    "evento": "cura",
+    "linhas": [
+     [
+      "celina",
+      "Separei três sementes boas de um punhado inteiro. Venha, que esse arranhão eu fecho num instante."
+     ]
+    ]
+   },
+   {
+    "id": "celina_feira",
+    "salas": [
+     "02A"
+    ],
+    "se": "!agua",
+    "linhas": [
+     [
+      "celina",
+      "Folha de juazeiro lava ferida e lava prato. Só não lava recibo falso."
+     ]
+    ]
+   },
+   {
+    "id": "celina_fim",
+    "salas": [
+     "01D",
+     "02A"
+    ],
+    "se": "agua",
+    "evento": "cura",
+    "linhas": [
+     [
+      "celina",
+      "Plantei as três. Uma já está pensando em nascer."
+     ],
+     [
+      "severino",
+      "Semente pensa?"
+     ],
+     [
+      "celina",
+      "Tudo que espera pensa um pouco."
+     ]
+    ]
+   }
+  ],
+  "ronaldo": [
+   {
+    "id": "ronaldo_recibo",
+    "salas": [
+     "02A"
+    ],
+    "se": "!agua",
+    "uma_vez": true,
+    "linhas": [
+     [
+      "ronaldo",
+      "Antigamente eu pagava a travessia com um vidro de mel. Hoje querem cobrar até a volta do vidro vazio."
+     ],
+     [
+      "severino",
+      "Quem assina o recibo?"
+     ],
+     [
+      "ronaldo",
+      "Ninguém. Só carimbam esse ferro."
+     ],
+     [
+      "ronaldo",
+      "Se achar moeda de feira por aí, daquelas furadas, eu troco. Tenho um remendo de chita que não rasga nem com ventania."
+     ]
+    ]
+   },
+   {
+    "id": "ronaldo_troca",
+    "salas": [
+     "02A"
+    ],
+    "se": "moeda_feira & !remendo_comprado",
+    "marcar": [
+     "remendo_comprado"
+    ],
+    "evento": "comprar_remendo",
+    "linhas": [
+     [
+      "ronaldo",
+      "Olhe só, moeda furada das antigas! Essa vale mais que recibo."
+     ],
+     [
+      "ronaldo",
+      "Fechado. O remendo é teu. Vai bem na ponta do lenço."
+     ],
+     [
+      "severino",
+      "Não vai pesar?"
+     ],
+     [
+      "ronaldo",
+      "Pesa um elogio."
+     ]
+    ]
+   },
+   {
+    "id": "ronaldo_espera",
+    "salas": [
+     "02A"
+    ],
+    "se": "!agua & !remendo_comprado",
+    "linhas": [
+     [
+      "ronaldo",
+      "Moeda furada, das antigas. Dizem que rolou uma por cima da cerca de espinho."
+     ]
+    ]
+   },
+   {
+    "id": "ronaldo_depois",
+    "salas": [
+     "02A"
+    ],
+    "se": "!agua",
+    "linhas": [
+     [
+      "ronaldo",
+      "Bonito o remendo. Se perguntarem, diga que foi caro."
+     ]
+    ]
+   },
+   {
+    "id": "ronaldo_fim",
+    "salas": [
+     "02A"
+    ],
+    "se": "agua",
+    "linhas": [
+     [
+      "ronaldo",
+      "Hoje a travessia voltou a custar um vidro de mel. E devolveram o vidro."
+     ],
+     [
+      "severino",
+      "E os recibos?"
+     ],
+     [
+      "ronaldo",
+      "Guardei uma cópia. Papel sem assinatura um dia encontra o dono."
+     ]
+    ]
+   }
+  ]
+ },
+ "cenas": {
+  "folheto": {
+   "marcar": [
+    "folheto"
+   ],
+   "linhas": [
+    [
+     "",
+     "Um folheto de cordel preso no arame. No canto, a marca de uma chapa de cobre."
+    ],
+    [
+     "severino",
+     "É a letra da minha mãe. O avesso está em branco."
+    ]
+   ]
+  },
+  "gota": {
+   "marcar": [
+    "folheto_revelado"
+   ],
+   "linhas": [
+    [
+     "",
+     "A água espirra da bica e uma gota atravessa o folheto. No avesso, um traço azul começa a aparecer."
+    ],
+    [
+     "severino",
+     "Não estava em branco. É uma carta. O caminho da água sai daqui, passa debaixo da igreja e vai pro vale."
+    ]
+   ]
+  },
+  "matriz_achada": {
+   "marcar": [],
+   "linhas": [
+    [
+     "",
+     "Uma matriz de madeira embrulhada em pano. O nome está ao contrário, como em toda matriz."
+    ],
+    [
+     "severino",
+     "Rua Joana... O Zé vai querer ver isto."
+    ]
+   ]
+  },
+  "eco": {
+   "marcar": [],
+   "linhas": [
+    [
+     "severino",
+     "Sem badalo, e mesmo assim cantou."
+    ],
+    [
+     "",
+     "Lá do vale, um baque de ferro responde. Embaixo, a porta dos fundos se abre."
+    ]
+   ]
+  },
+  "coronel_entrada": {
+   "marcar": [],
+   "linhas": [
+    [
+     "coronel",
+     "Eu paguei pelo ferro desta comporta."
+    ],
+    [
+     "severino",
+     "E a água, comprou de quem?"
+    ]
+   ]
+  },
+  "coronel_fim": {
+   "marcar": [],
+   "linhas": [
+    [
+     "coronel",
+     "Quando me deram a ordem, o primeiro nome já tinha sumido."
+    ],
+    [
+     "severino",
+     "Quem deu?"
+    ],
+    [
+     "coronel",
+     "Veio carimbada. Solte a trava, menino. O ferro é meu. A água nunca foi."
+    ]
+   ]
+  },
+  "chapa": {
+   "marcar": [],
+   "linhas": [
+    [
+     "severino",
+     "Tem um nome raspado aqui. Dá pra sentir com o dedo."
+    ],
+    [
+     "",
+     "A água desce o vale e entra no canal velho. Ao longe, alguém grita que a bica acordou."
+    ]
+   ]
+  },
+  "epilogo": {
+   "marcar": [],
+   "linhas": [
+    [
+     "antonio",
+     "Escute. Isso é água enchendo lata."
+    ],
+    [
+     "severino",
+     "A chapa veio sem nome, seu Antônio. O Coronel disse que já recebeu assim."
+    ],
+    [
+     "antonio",
+     "Então tem outra mão nessa história. Descanse hoje. A água achou o caminho, a gente acha o resto."
+    ]
+   ]
+  },
+  "epilogo_com_nome": {
+   "marcar": [],
+   "linhas": [
+    [
+     "antonio",
+     "Escute. Isso é água enchendo lata na Rua Joana Cavadeira."
+    ],
+    [
+     "severino",
+     "O senhor conheceu ela?"
+    ],
+    [
+     "antonio",
+     "Cavou mais que todos nós. Eu tinha esquecido o nome, acredita? Precisou o Zé imprimir."
+    ],
+    [
+     "severino",
+     "Então um nome já voltou. Falta saber quem anda raspando os outros."
+    ],
+    [
+     "antonio",
+     "Descanse hoje. A água achou o caminho, a gente acha o resto."
+    ]
+   ]
+  },
+  "escada_presa": {
+   "marcar": [],
+   "linhas": [
+    [
+     "",
+     "A escada está recolhida. A tranca fica lá em cima, do lado do telhado."
+    ]
+   ]
+  }
+ }
+}

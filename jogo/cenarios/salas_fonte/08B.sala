@@ -1,0 +1,24 @@
+# 08B · Trono de Areia — duelo com o Chefe do Deserto
+id 08B
+nome Trono de Areia
+tam 40 23
+musica fase08
+ambiente vento_sertao
+tom #f8dcc0
+entrada inicio 2.4 18 1
+entrada volta 36 18 -1
+saida esquerda 08A volta
+saida direita 09A inicio 0 40 chefao_deserto
+b 0 18 40 5
+b 0 0 2 14
+b 38 0 2 15
+p 8 15 4
+p 28 15 4
+e portao 38 18 marca=chefao_deserto altura=3
+deco lampiao 5 18
+e luz 5 14.6 cor=#FF9050 raio=1.1 tremula=sim
+deco lampiao 35 18
+e luz 35 14.6 cor=#FF9050 raio=1.1 tremula=sim
+deco caveira_boi 14 18
+deco caveira_boi 25.4 18
+e chefao 30 18 tipo=deserto

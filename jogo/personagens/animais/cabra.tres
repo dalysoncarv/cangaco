@@ -1,0 +1,100 @@
+[gd_resource type="SpriteFrames" format=3]
+
+[ext_resource type="Texture2D" path="res://personagens/animais/cabra.png" id="1"]
+
+[sub_resource type="AtlasTexture" id="a_andar_0"]
+atlas = ExtResource("1")
+region = Rect2(0, 0, 36, 30)
+
+[sub_resource type="AtlasTexture" id="a_andar_1"]
+atlas = ExtResource("1")
+region = Rect2(36, 0, 36, 30)
+
+[sub_resource type="AtlasTexture" id="a_andar_2"]
+atlas = ExtResource("1")
+region = Rect2(72, 0, 36, 30)
+
+[sub_resource type="AtlasTexture" id="a_andar_3"]
+atlas = ExtResource("1")
+region = Rect2(108, 0, 36, 30)
+
+[sub_resource type="AtlasTexture" id="a_andar_4"]
+atlas = ExtResource("1")
+region = Rect2(144, 0, 36, 30)
+
+[sub_resource type="AtlasTexture" id="a_andar_5"]
+atlas = ExtResource("1")
+region = Rect2(180, 0, 36, 30)
+
+[sub_resource type="AtlasTexture" id="a_repouso_0"]
+atlas = ExtResource("1")
+region = Rect2(0, 30, 36, 30)
+
+[sub_resource type="AtlasTexture" id="a_repouso_1"]
+atlas = ExtResource("1")
+region = Rect2(36, 30, 36, 30)
+
+[sub_resource type="AtlasTexture" id="a_repouso_2"]
+atlas = ExtResource("1")
+region = Rect2(72, 30, 36, 30)
+
+[sub_resource type="AtlasTexture" id="a_repouso_3"]
+atlas = ExtResource("1")
+region = Rect2(108, 30, 36, 30)
+
+[sub_resource type="AtlasTexture" id="a_repouso_4"]
+atlas = ExtResource("1")
+region = Rect2(144, 30, 36, 30)
+
+[sub_resource type="AtlasTexture" id="a_repouso_5"]
+atlas = ExtResource("1")
+region = Rect2(180, 30, 36, 30)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("a_andar_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("a_andar_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("a_andar_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("a_andar_3")
+}, {
+"duration": 1.0,
+"texture": SubResource("a_andar_4")
+}, {
+"duration": 1.0,
+"texture": SubResource("a_andar_5")
+}],
+"loop": true,
+"name": &"andar",
+"speed": 9.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("a_repouso_0")
+}, {
+"duration": 1.0,
+"texture": SubResource("a_repouso_1")
+}, {
+"duration": 1.0,
+"texture": SubResource("a_repouso_2")
+}, {
+"duration": 1.0,
+"texture": SubResource("a_repouso_3")
+}, {
+"duration": 1.0,
+"texture": SubResource("a_repouso_4")
+}, {
+"duration": 1.0,
+"texture": SubResource("a_repouso_5")
+}],
+"loop": true,
+"name": &"repouso",
+"speed": 3.0
+}]

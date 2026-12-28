@@ -1,0 +1,20 @@
+CANGAÇO 1.0 · LICENÇAS E ORIGENS
+
+Conteúdo do jogo
+  Desenhos, animações, letras, cenários, músicas, efeitos, vozes sintetizadas,
+  falas e código foram criados para este projeto. A lista completa, arquivo por
+  arquivo, está em docs/ativos.csv no pacote de fontes.
+  A licença de distribuição do conteúdo ainda não foi escolhida pela autoria do
+  projeto. Até lá, considere todos os direitos reservados.
+
+Motor
+  Godot Engine 4.8, licença MIT ............ GODOT_LICENSE.txt
+  Componentes de terceiros do motor ........ GODOT_TERCEIROS.txt
+
+Ferramentas usadas só na produção (não acompanham o jogo)
+  Python, NumPy, Pillow, SoundFile e libsndfile.
+
+Referências
+  As pranchas em referencias/ orientaram a direção de arte. Nenhum pixel delas
+  foi copiado para o jogo. Celeste foi citado apenas como padrão de qualidade de
+  controle; nada daquele jogo foi usado.

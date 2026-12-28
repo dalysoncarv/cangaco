@@ -1,0 +1,53 @@
+# 15A · Fazenda Bigode Grosso — não fique na luz
+id 15A
+nome Cerca de Arame
+tam 124 23
+musica fase15
+ambiente vale
+tom #c8e0d8
+entrada inicio 1.4 18 1
+entrada volta 121 18 -1
+saida esquerda 14B volta
+saida direita 15B inicio
+b 0 18 30 5
+b 34 18 26 5
+b 65 16 9 7
+b 79 18 45 5
+b 40 15 5 3
+b 53 15 4 3
+b 90 15 6 3
+b 106 15 5 3
+b 30 22 4 1
+b 60 22 5 1
+b 74 22 5 1
+e espinhos 30 22 largura=4
+e espinhos 60 22 largura=5
+e espinhos 74 22 largura=5
+p 13 13 6
+p 22 9 3
+p 46 9 3
+p 82 13 5
+p 97 9 3
+e holofote 23.5 9.6 angulo=108 varre=30 ciclo=5
+e holofote 47.5 9.6 angulo=90 varre=38 ciclo=6
+e holofote 98.5 9.6 angulo=96 varre=40 ciclo=5.5
+e dica 7 18 texto=~a_luz_chama_o_bando:_passe_no_escuro largura=7
+deco cartaz 4 18
+deco cerca 18 18
+deco fardo 27 18
+deco torre_vento 37 18 z=-1
+deco barril 42 15
+deco caixote 58 18
+deco cerca 69 16
+deco algodao 86 18
+deco algodao 88.6 18
+deco fardo 93 15
+deco cerca 102 18
+deco bandeira_bigode 108 15
+deco lampiao 116 18
+e luz 116 14.6 cor=#FFC878 raio=1.0 tremula=sim
+e vilao 25 18 especie=pistoleiro
+e vilao 49 18 especie=escudo
+e vilao 70 16 especie=espingarda
+e vilao 93 15 especie=pistoleiro
+e vilao 109 15 especie=atirador

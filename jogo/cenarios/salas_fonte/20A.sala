@@ -1,0 +1,62 @@
+# 20A · O Horizonte Final — três arcos, três travas
+id 20A
+nome Os Três Arcos
+tam 134 23
+musica fase20
+ambiente vento_sertao
+tom #ffe4d4
+entrada inicio 1.4 18 1
+entrada vela 47 18 1
+entrada vela2 97 18 1
+entrada volta 131 18 -1
+saida esquerda 19B volta
+saida direita 20B inicio
+b 0 18 16 5
+b 33 17 11 6
+b 42 0 2 13
+b 44 18 8 5
+b 65 17 8 6
+b 80 17 14 6
+b 92 0 2 13
+b 94 18 8 5
+b 120 18 14 5
+b 128 0 2 14
+e portao 42 17 marca=arco1 altura=4
+e portao 92 17 marca=arco2 altura=4
+e portao 128 18 marca=arco3 altura=4
+e balsa 18 17 dx=12 ciclo=6.5
+p 36 14 4
+e mecanismo 38 14 tipo=trava marca=arco1 evento=arco
+e plataforma_luz 56.4 17
+e plataforma_luz 61.8 16 fase=0.5
+e plataforma_luz 76.6 16
+p 84 14 3
+p 87 11 3
+e mecanismo 88.5 11 tipo=trava marca=arco2 evento=arco
+e carrinho 103.7 18 dx=14.6
+e estaca 108.5 18
+e estaca 113.6 18
+p 121 15 4
+e mecanismo 123 15 tipo=trava marca=arco3 evento=arco
+e vento 0 0 alterna=sim forca=56 de=52 ate=79 calmaria=2.4 duracao=1.3
+deco mandacaru_a 6 18
+deco pedra 11 18
+deco caveira_boi 41 17
+deco mandacaru_b 50.4 18
+deco caveira_boi 71 17
+deco bandeira_bigode 82 17
+deco mandacaru_b 90.4 17
+deco pedra 100.4 18
+deco bandeira_bigode 126 18
+deco caveira_boi 132 18
+e morador 8 18 quem=celina fala=horizonte_celina vira=-1
+e dica 34.6 17 texto=~solte_a_trava_para_abrir_o_arco largura=3
+e descanso 47 18 entrada=vela
+e descanso 97 18 entrada=vela2
+e vilao 40 17 especie=rifle
+e vilao 69 17 especie=escudo
+e vilao 86 17 especie=espingarda
+e vilao 90 17 especie=pistoleiro
+e vilao 99.6 18 especie=dinamite
+e vilao 125 18 especie=escudo
+e coletavel 61.8 12.4 tipo=coracao

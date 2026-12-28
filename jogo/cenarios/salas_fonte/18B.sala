@@ -1,0 +1,54 @@
+# 18B · O Cofre dos Nomes — três matrizes abrem a saída
+id 18B
+nome O Cofre dos Nomes
+tam 74 23
+musica fase18
+ambiente vale
+tom #d0c0c8
+entrada inicio 1.4 18 1
+entrada vela 28 18 1
+entrada volta 70 18 -1
+saida esquerda 18A volta
+saida direita 19A inicio 0 40 matrizes_originais
+b 0 0 74 3
+b 0 18 20 5
+b 20 22 6 1
+b 26 18 20 5
+b 46 22 6 1
+b 52 18 22 5
+b 72 3 2 12
+b 31 10 9 1
+e espinhos 20 22 largura=6
+e espinhos 46 22 largura=6
+e portao 72 18 marca=matrizes_originais altura=3
+p 5 15 5
+p 11 12 4
+p 5 9 5
+p 42 15 3
+p 43 12 3
+p 55 15 4
+p 60 12 4
+p 65 9 4
+e coletavel 7 7.8 tipo=matriz marca=mz1
+e coletavel 32.6 8.8 tipo=matriz marca=mz2
+e coletavel 67 7.8 tipo=matriz marca=mz3
+deco escora 14.6 18
+e luz 14.6 16 cor=#FFB060 raio=1.0 tremula=sim
+deco minerio 3 18
+e luz 3 17 cor=#FCC848 raio=0.8
+deco minerio_azul 30.6 18
+e luz 30.6 17 cor=#50D8CC raio=0.8
+deco escora 38 18
+e luz 38 16 cor=#FFB060 raio=1.0 tremula=sim
+deco minerio 53.6 18
+e luz 53.6 17 cor=#FCC848 raio=0.8
+deco escora 63.6 18
+e luz 63.6 16 cor=#FFB060 raio=1.0 tremula=sim
+deco minerio_azul 69 18
+e luz 69 17 cor=#50D8CC raio=0.8
+e dica 9 18 texto=~ache_as_três_matrizes largura=6
+e descanso 28 18 entrada=vela
+e vilao 36 10 especie=atirador
+e vilao 42 18 especie=escudo
+e vilao 57 18 especie=espingarda
+e vilao 66 18 especie=dinamite

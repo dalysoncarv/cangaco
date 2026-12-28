@@ -1,0 +1,18 @@
+extends RefCounted
+## Rotas com comandos normais, uma por sala. Unidades em tiles.
+const SALAS := {
+	"01A": "+direita x>17.6 pular:16 chao x>30.2 pular:16 x>31.5 chao x>38.2 pular:16 x>39.5 chao x>45.4 pular:16 x>49.5 chao x>60.4 pular:16 chao x>64.2 pular:18 x>65.4 chao x>78 sala=01B",
+	"01B": "+direita x>19.3 pular:14 w10 lenco:4 x>30.5 chao x>38.6 -direita w12 +direita w2 -direita lenco:4 marca=bomba_solta w60 +direita x>58.3 pular:14 w10 lenco:4 x>68.5 chao sala=01C",
+	"01C": "+direita x>15.4 pular:16 x>18 chao x>21.2 pular:18 x>22.2 chao pular:12 x>23.4 chao x>27.6 pular:20 w8 dash:4 chao x>36.2 pular:20 w14 dash:4 x>44.4 chao x>53.2 pular:18 x>54.4 chao x>68.4 pular:20 w6 dash:4 x>73 chao x>79.3 pular:18 x>80.4 chao x>87.2 pular:20 w10 dash:4 x>93.5 chao sala=01D",
+	"01D": "+direita x>18.6 -direita w10 pular:14 w6 chao y<28 escala=20/+/+ x>22.6 chao x>25.2 pular:16 w8 lenco:4 x>36.5 chao x>47.2 pular:18 x>48.5 chao sala=02A",
+	"02A": "+direita x>20 sala=02B",
+	"02B": "+direita x>7.2 pular:16 x>8.5 chao x>10 pular:16 x>12 chao x>22.3 pular:12 x>25 chao x>26 pular:8 x>27.6 chao x>28.8 pular:8 x>30.4 chao x>31.6 pular:16 x>34 chao x>46.2 pular:16 x>49 chao x>50 pular:8 x>51.6 chao x>52.8 pular:8 x>54.4 chao x>55.6 pular:16 x>58 chao x>80.2 pular:12 x>82.4 chao x>83.5 pular:8 x>85 chao x>86 pular:12 x>88 chao x>104 chao sala=02C",
+	"02B_missao": "+direita x>7.2 pular:16 x>8.5 chao x>10 pular:16 x>12 chao x>22.3 pular:12 x>25 chao x>26 pular:8 x>27.6 chao x>28.8 pular:8 x>30.4 chao x>31.6 pular:16 x>34 chao x>46.2 pular:16 x>49 chao x>50 pular:8 x>51.6 chao x>52.8 pular:8 x>54.4 chao x>55.6 pular:16 x>58 -direita chao w8 pular:16 w10 chao y<15 +direita x>58.9 pular:10 x>61.4 chao x>62.4 pular:10 x>64.4 chao x>65.4 pular:10 x>67.6 -direita chao w40 pular:14 marca=matriz_encontrada conversa livre +direita x>80.2 pular:12 x>82.4 chao x>83.5 pular:8 x>85 chao x>86 pular:12 x>88 chao x>95.4 -direita w14 interagir:4 marca=escada_aberta sala=02A",
+	"02C": "+direita x>17.6 pular:18 x>19 chao x>21 vence=Sentinela +direita x>45 pular:18 x>46.2 chao x>47.6 pular:14 x>50.2 chao x>54.4 -direita w12 lenco:4 marca=valvula_bica conversa livre w60 +direita x>72.8 pular:18 x>74 chao x>76.4 vence=Sentinela +direita x>89.8 pular:18 x>91 chao sala=02D",
+	"02D": "+direita x>31 -direita w8 escala=35/+/+ w4 -direita chao escala=28/+/+ w4 -direita chao escala=22/+/+ w4 -direita chao escala=17.6/-/-/! x<24 -esquerda chao w6 lenco:4 marca=sino conversa livre +direita x>31 -direita chao +baixo pular:4 w14 chao pular:4 w14 chao pular:4 w14 -baixo y>41.9 chao +direita sala=03A",
+	"03A": "+direita x>13.2 pular:16 x>15 chao x>16 pular:16 x>18 chao x>25.2 pular:20 x>30 chao x>37.2 pular:20 x>42 chao x>49.2 pular:20 x>54 chao x>61.2 pular:20 x>66 chao x>71.2 pular:14 x>75 chao x>78.2 pular:10 x>80 chao x>83.2 pular:16 x>84.2 chao x>86.2 pular:18 x>87.3 chao x>89.2 pular:16 x>90.5 chao sala=03B",
+	"03A_baixa": "+direita x>14.2 chao x>83.2 pular:18 x>84.2 chao x>86.2 pular:18 x>87.3 chao x>89.2 pular:16 x>90.5 chao sala=03B",
+	"03B": "+direita x>13.2 pular:20 x>18 chao x>22.2 pular:20 x>28 chao x>33.2 pular:20 w14 dash:4 x>40 chao x>47.2 pular:18 w6 alvo lenco:4 w10 alvo lenco:4 x>64.2 chao x>73.2 pular:20 w12 dash:4 x>78 chao x>81.2 pular:20 w12 dash:4 x>86 chao x>89.2 pular:20 w12 dash:4 x>94 chao x>97.2 pular:20 w12 dash:4 x>102 chao sala=03C",
+	"03C": "+direita x>17.6 pular:18 x>19 chao x>29.6 pular:18 x>31 chao x>33 vence=Sentinela +direita x>39.2 -direita +cima pular:18 w8 alvo lenco:4 -cima +direita x>44.2 x>60 sala=03D",
+	"03D": "+direita conversa livre -direita duelo -direita w100 conversa livre marca=coronel_vencido trava marca=agua",
+}

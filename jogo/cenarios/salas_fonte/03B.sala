@@ -1,0 +1,60 @@
+# 03B · Ponte das Fitas — a fita avisa a rajada; vento, salto e laço, com apoio inferior para errar
+id 03B
+nome Ponte das Fitas
+tam 124 28
+musica pena_sobre_pedra
+ambiente vale
+tom #d6d0f2
+entrada inicio 1.4 18 1
+entrada volta 121.6 14 -1
+saida esquerda 03A volta
+saida direita 03C inicio
+b 0 18 14 10
+b 14 24 26 4
+p 18 18 5
+p 19 22 3
+p 19 20 3
+p 28 18 6
+b 40 17 8 11
+b 48 24 16 4
+p 48 22 3
+p 48 20 3
+p 48 18 3
+e argola 53 11.4
+e argola 59.4 10.4
+b 64 16 10 12
+b 74 24 28 4
+p 78 16 4
+p 78 22 3
+p 78 20 3
+p 78 18 3
+p 86 15 4
+p 94 14 4
+b 102 14 22 14
+e vento 0 0 de=10 ate=66 sentido=1 forca=70
+e vento 0 0 de=66 ate=102 sentido=-1 forca=62
+e fita 11 18 comprimento=26 haste=40 sentido=1
+e fita 45 17 comprimento=24 haste=36 sentido=1
+e fita 70 16 comprimento=26 haste=38 sentido=-1
+e fita 80 16 comprimento=18 haste=26 sentido=-1
+e fita 104.4 14 comprimento=24 haste=36 sentido=-1
+e dica 9.4 18 texto=~a_fita_vira_antes_da_rajada largura=8
+e dica 46 17 acoes=lenco texto=~de_argola_em_argola largura=5
+e dica 71 16 texto=~vento_contra:_espere_a_calmaria largura=7
+deco cristal 4 18
+e luz 4 17.4 cor=#8198DA raio=0.8
+deco arbusto 7 18 vento=1
+deco pedra 36.6 24
+deco cristal 32 24
+e luz 32 23.4 cor=#C771F5 raio=0.8
+deco cristal 60 24
+e luz 60 23.4 cor=#C771F5 raio=0.8
+deco bandeira 66.4 16
+deco arbusto 74 16 vento=1
+deco cristal 90 24
+e luz 90 23.4 cor=#8198DA raio=0.8
+deco caveira_boi 97 24
+deco bandeira 108 14
+deco arbusto 112 14 vento=1
+deco cristal 116.4 14
+e luz 116.4 13.4 cor=#C771F5 raio=0.9

@@ -1,0 +1,52 @@
+# 06A · Cemitério Antigo — vultos jogam espinho por cima; aproximar é mais seguro
+id 06A
+nome Cemitério Antigo
+tam 112 23
+musica fase06
+ambiente vale
+tom #cfe2d6
+entrada inicio 1.4 18 1
+entrada volta 109.6 18 -1
+saida esquerda 05B volta
+saida direita 06B inicio
+b 0 18 24 5
+b 24 22 5 1
+b 29 18 38 5
+b 37 15 5 3
+b 67 22 5 1
+b 72 18 40 5
+b 85 16 4 2
+b 89 14 5 4
+p 53 15 5
+e espinhos 24 22 largura=5
+e espinhos 48 18 largura=3
+e espinhos 67 22 largura=5
+deco lapide 5 18
+deco velas 7.4 18
+e luz 7.4 17 cor=#FFBE78 raio=0.8 tremula=sim
+deco coluna 16 18
+deco lapide 19.6 18
+deco lapide 31 18
+deco velas 33 18
+e luz 33 17 cor=#FFBE78 raio=0.8 tremula=sim
+deco velas 39.4 15
+e luz 39.4 14 cor=#FFBE78 raio=0.8 tremula=sim
+deco lapide 44 18
+deco coluna 59.4 18
+deco lapide 62 18
+deco lapide 64.4 18
+deco lapide 74 18
+deco velas 76.4 18
+e luz 76.4 17 cor=#FFBE78 raio=0.8 tremula=sim
+deco coluna 81 18
+deco velas 91.4 14
+e luz 91.4 13 cor=#78E0A8 raio=0.9 tremula=sim
+deco lapide 97 18
+deco lapide 100 18
+deco coluna 105 18
+e morador 12 18 quem=celina vira=-1
+e descanso 103 18 entrada=volta
+e vilao 34 18 especie=vulto
+e vilao 57 18 especie=alma
+e vilao 79 18 especie=vulto
+e vilao 98 18 especie=vulto

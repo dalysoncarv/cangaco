@@ -1,0 +1,89 @@
+# 02B · Telhas Soltas — telhas rangem, cedem e voltam; a silenciosa guarda a matriz; escada destravada por cima
+id 02B
+nome Telhas Soltas
+tam 116 30
+musica peso_de_mel
+ambiente feira
+tom #e6cbd0
+entrada inicio 1.4 25 1
+entrada volta 113.6 22 -1
+entrada escada 97.6 18 -1
+saida esquerda 02A volta
+saida direita 02C inicio
+b 0 25 12 5
+b 12 28 104 2
+p 8 23 3
+c 12 22 10 6
+r 11 21 12 1
+p 23 26 1
+p 23 24 1
+p 23 22 1
+e telha 25.6 20
+e telha 28.4 20
+e telha 31.2 20
+c 34 20 12 8
+r 33 19 14 1
+p 47 26 1
+p 47 24 1
+p 47 22 1
+p 47 20 1
+e telha 49.6 18
+e telha 52.4 18
+e telha 55.2 18
+c 58 18 22 10
+r 57 17 24 1
+p 58 15 2
+e telha 62 14
+e telha 65 14
+e telha 68 14 silenciosa=sim
+e telha 71 14
+e coletavel 68 12.6 tipo=matriz marca=matriz_encontrada oculto=sim
+p 81 26 1
+p 81 24 1
+p 81 22 1
+p 81 20 1
+p 81 18 1
+e telha 83.2 17
+e telha 85.8 17
+c 88 19 14 9
+r 87 18 16 1
+b 103 22 13 8
+e dica 20.6 21 acoes=pular texto=~telha_solta_canta_antes_de_cair largura=6
+e dica 59 17 texto=~quatro_telhas,_três_cantam largura=6 ate_marca=matriz_encontrada
+deco casa_b 4 25
+deco escada 96 18
+e examinavel 96 18 evento=destravar_escada condicao=!escada_aberta rotulo=DESTRAVAR
+e examinavel 96 18 evento=descer_escada condicao=escada_aberta rotulo=DESCER
+e fita 14 21 comprimento=16 haste=24
+e fita 60.4 17 comprimento=16 haste=22
+deco gaiola 38 19
+deco gaiola 76.6 17
+deco lampiao 90 18
+e luz 90 14.6 raio=0.8 tremula=sim
+deco varal 28.6 28
+deco barril 25 28
+deco caixote 51 28
+deco potes 54 28
+deco caixote 84 28
+deco palma 107 22
+deco lampiao 110 22
+e luz 110 18.6 raio=0.8 tremula=sim
+e bicho 40 19 especie=galinha de=35 ate=45
+e bicho 53 28 especie=galinha de=49 ate=56
+frente janela_azul 14.4 25
+frente janela_azul_f 19 25
+frente porta_azul 16.8 28.1
+frente janela_verde 36.4 23.4
+frente janela_verde 43 23.4
+frente porta_verde 39.8 28.1
+frente janela_rubra 60.4 21.6
+frente janela_rubra_f 65 21.6
+frente janela_rubra 72 21.6
+frente janela_rubra 76.6 21.6
+frente porta_rubra 68.4 28.1
+frente janela_rubra 62.4 26
+frente janela_rubra_f 74.6 26
+frente janela_azul 90.4 22.4
+frente janela_azul 95 22.4
+frente janela_azul_f 99.4 22.4
+frente porta_azul 93 28.1

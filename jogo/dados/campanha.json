@@ -1,0 +1,394 @@
+{
+ "versao": "0.1",
+ "observacao": "Só as fases e chefes com jogavel=true existem como conteúdo. O restante é plano de produção.",
+ "fases": [
+  {
+   "numero": 1,
+   "nome": "O Sertão Esquecido",
+   "ato": "Ato I",
+   "identidade": "Terracota, cata-vento, cabras, poeira e mandacaru",
+   "audio": "Viola espaçada, metal rangendo",
+   "historia": "A bomba parou.",
+   "jogavel": true,
+   "salas": [
+    "01A",
+    "01B",
+    "01C",
+    "01D"
+   ],
+   "faixa": "vento_na_lata",
+   "segredos": [
+    "moeda_feira"
+   ]
+  },
+  {
+   "numero": 2,
+   "nome": "Vila do Sertão",
+   "ato": "Ato I",
+   "identidade": "Fachadas caiadas, telhas frágeis, feira, galinhas e varais",
+   "audio": "Xote de sanfona, vozes de feira",
+   "historia": "A matriz reaparece.",
+   "jogavel": true,
+   "salas": [
+    "02A",
+    "02B",
+    "02C",
+    "02D"
+   ],
+   "faixa": "peso_de_mel",
+   "segredos": [
+    "matriz_encontrada",
+    "escada_aberta"
+   ]
+  },
+  {
+   "numero": 3,
+   "nome": "Vale dos Corvos",
+   "ato": "Ato I",
+   "identidade": "Lua lilás, torres partidas, rajadas e mergulhos",
+   "audio": "Rabeca grave e asas",
+   "historia": "Duelo 1.",
+   "jogavel": true,
+   "salas": [
+    "03A",
+    "03B",
+    "03C",
+    "03D"
+   ],
+   "faixa": "pena_sobre_pedra",
+   "segredos": [
+    "chapa_cobre"
+   ]
+  },
+  {
+   "numero": 4,
+   "nome": "Caverna das Almas",
+   "ato": "Ato II",
+   "identidade": "Cristais violetas, túneis secretos e plataformas reveladas por ecos",
+   "audio": "Gotas afinadas e fole distante",
+   "historia": "Duelo 2.",
+   "jogavel": true,
+   "salas": [
+    "04A",
+    "04B"
+   ],
+   "faixa": "fase04",
+   "segredos": []
+  },
+  {
+   "numero": 5,
+   "nome": "Serra Congelada",
+   "ato": "Ato II",
+   "identidade": "Geada sobrenatural azul, pontes de corda e piso escorregadio",
+   "audio": "Assobio de vento, viola abafada",
+   "historia": "Água presa no gelo.",
+   "jogavel": true,
+   "salas": [
+    "05A",
+    "05B"
+   ],
+   "faixa": "fase05",
+   "segredos": []
+  },
+  {
+   "numero": 6,
+   "nome": "Cemitério Antigo",
+   "ato": "Ato II",
+   "identidade": "Lápides, almas e passagens visíveis à luz de velas",
+   "audio": "Sinos e passos ocos",
+   "historia": "Duelo 3.",
+   "jogavel": true,
+   "salas": [
+    "06A",
+    "06B"
+   ],
+   "faixa": "fase06",
+   "segredos": []
+  },
+  {
+   "numero": 7,
+   "nome": "Fortaleza Vermelha",
+   "ato": "Ato II",
+   "identidade": "Bastiões rubros, soldados, alçapões e bandeiras de ronda",
+   "audio": "Zabumba seca e botas",
+   "historia": "Encontrar os selos falsos.",
+   "jogavel": true,
+   "salas": [
+    "07A",
+    "07B"
+   ],
+   "faixa": "fase07",
+   "segredos": []
+  },
+  {
+   "numero": 8,
+   "nome": "Deserto Ardente",
+   "ato": "Ato II",
+   "identidade": "Abismos laranja, cabos que vergam e queda de pedras",
+   "audio": "Cordas estalando e baião suspenso",
+   "historia": "Cruzar o canal rompido.",
+   "jogavel": true,
+   "salas": [
+    "08A",
+    "08B"
+   ],
+   "faixa": "fase08",
+   "segredos": []
+  },
+  {
+   "numero": 9,
+   "nome": "Cidade Perdida",
+   "ato": "Ato II",
+   "identidade": "Cidade abandonada, arcos quebrados, sentinelas e colapso em cadeia",
+   "audio": "Portas ao vento e tema de feira em andamento lento",
+   "historia": "Conferir recibos.",
+   "jogavel": true,
+   "salas": [
+    "09A",
+    "09B"
+   ],
+   "faixa": "fase09",
+   "segredos": []
+  },
+  {
+   "numero": 10,
+   "nome": "O Último Refúgio",
+   "ato": "Ato II",
+   "identidade": "Vila de bandeirinhas, palco, casais e luzes no compasso",
+   "audio": "Três forrós eletrônicos originais em 8 bits, sem parar",
+   "historia": "A vila onde o forró nunca acaba.",
+   "jogavel": true,
+   "salas": [
+    "10A"
+   ],
+   "faixa": "forro",
+   "segredos": []
+  },
+  {
+   "numero": 11,
+   "nome": "A Noite do Rapto",
+   "ato": "Ato III",
+   "identidade": "Vila escura, festa interrompida e tochas na serra",
+   "audio": "Forró que para no meio e perseguição em lá menor",
+   "historia": "Sebastião do Bigode Grosso leva Maria Bonita no meio da dança.",
+   "jogavel": true,
+   "salas": [
+    "11A",
+    "11B"
+   ],
+   "faixa": "fase11",
+   "segredos": []
+  },
+  {
+   "numero": 12,
+   "nome": "Estrada da Caatinga",
+   "ato": "Ato III",
+   "identidade": "Amanhecer, postes de telégrafo e capangas atrás das pedras",
+   "audio": "Galope de zabumba e sanfona",
+   "historia": "Severino corre atrás do caminhão.",
+   "jogavel": true,
+   "salas": [
+    "12A",
+    "12B"
+   ],
+   "faixa": "fase12",
+   "segredos": []
+  },
+  {
+   "numero": 13,
+   "nome": "O Trem do Algodão",
+   "ato": "Ato III",
+   "identidade": "Tetos de vagão, vento e paisagem correndo",
+   "audio": "Bateria que imita roda no trilho",
+   "historia": "O caminhão embarcou no trem. Severino também.",
+   "jogavel": true,
+   "salas": [
+    "13A",
+    "13B"
+   ],
+   "faixa": "fase13",
+   "segredos": []
+  },
+  {
+   "numero": 14,
+   "nome": "Garganta dos Rifles",
+   "ato": "Ato III",
+   "identidade": "Paredões vermelhos, atiradores e dinamite",
+   "audio": "Sino e viola em duelo ao sol",
+   "historia": "O bando fecha a única passagem da serra.",
+   "jogavel": true,
+   "salas": [
+    "14A",
+    "14B"
+   ],
+   "faixa": "fase14",
+   "segredos": []
+  },
+  {
+   "numero": 15,
+   "nome": "Fazenda Bigode Grosso",
+   "ato": "Ato III",
+   "identidade": "Noite, cercas e holofotes que varrem o terreno",
+   "audio": "Passos curtos, sino e silêncio",
+   "historia": "Entrar sem ser visto na casa do homem mais temido da vila.",
+   "jogavel": true,
+   "salas": [
+    "15A",
+    "15B"
+   ],
+   "faixa": "fase15",
+   "segredos": []
+  },
+  {
+   "numero": 16,
+   "nome": "O Casarão",
+   "ato": "Ato III",
+   "identidade": "Salão de cortinas vermelhas, lustres e retratos do dono",
+   "audio": "Marcha de salão e tango de salteador",
+   "historia": "O duelo com Sebastião e a volta para a festa.",
+   "jogavel": true,
+   "salas": [
+    "16A",
+    "16B"
+   ],
+   "faixa": "fase16",
+   "segredos": []
+  },
+  {
+   "numero": 17,
+   "nome": "Montanha Solitária",
+   "ato": "Ato IV",
+   "identidade": "Penhascos azuis, rajadas alternadas e plataformas de luz",
+   "audio": "Sopro e sinos claros",
+   "historia": "A prova da Santa da Serra e o sol que volta.",
+   "jogavel": true,
+   "salas": [
+    "17A",
+    "17B"
+   ],
+   "faixa": "fase17",
+   "segredos": []
+  },
+  {
+   "numero": 18,
+   "nome": "A Mina Escondida",
+   "ato": "Ato IV",
+   "identidade": "Trilhos, vagões, minério brilhante e desvios rápidos",
+   "audio": "Ferro ritmado e ecos",
+   "historia": "Achar as três matrizes com os nomes raspados.",
+   "jogavel": true,
+   "salas": [
+    "18A",
+    "18B"
+   ],
+   "faixa": "fase18",
+   "segredos": []
+  },
+  {
+   "numero": 19,
+   "nome": "A Torre do Cangaceiro",
+   "ato": "Ato IV",
+   "identidade": "Escalada vertical carmesim, elevadores e guardas em revezamento",
+   "audio": "Marcha de zabumba e cordas tensas",
+   "historia": "Vencer os guardas e acender o sinal para as vilas.",
+   "jogavel": true,
+   "salas": [
+    "19A",
+    "19B"
+   ],
+   "faixa": "fase19",
+   "segredos": []
+  },
+  {
+   "numero": 20,
+   "nome": "O Horizonte Final",
+   "ato": "Ato IV",
+   "identidade": "Disco solar vermelho, arcos e três comportas ligadas",
+   "audio": "Motivos de vila reunidos em arranjo inédito",
+   "historia": "O duelo com o Senhor do Deserto e o sertão verde.",
+   "jogavel": true,
+   "salas": [
+    "20A",
+    "20B",
+    "20C"
+   ],
+   "faixa": "fase20",
+   "segredos": []
+  }
+ ],
+ "chefes": {
+  "coronel": {
+   "numero": 1,
+   "nome": "Coronel de Ferro",
+   "subtitulo": "O General do Cangaço",
+   "fase": 3,
+   "jogavel": true,
+   "logica": "Capa vermelha, bigode, chapéu e fuzil. Cobertura e contra-ataque.",
+   "recompensa": "Chapa de cobre",
+   "timbre": "Marcha quebrada de zabumba",
+   "marcas": 6
+  },
+  "donzela": {
+   "numero": 2,
+   "nome": "Donzela do Sertão",
+   "subtitulo": "A Alma da Caatinga",
+   "fase": 4,
+   "jogavel": false,
+   "logica": "Onda de eco, reflexos falsos e orbe que revela a figura verdadeira.",
+   "recompensa": "Cristal de escuta",
+   "timbre": "Rabeca e vidro"
+  },
+  "sombrio": {
+   "numero": 3,
+   "nome": "Cangaceiro Sombrio",
+   "subtitulo": "O Fantasma do Sertão",
+   "fase": 6,
+   "jogavel": false,
+   "logica": "Sombras antecipam cortes e o último golpe prende a lâmina na pedra.",
+   "recompensa": "Selo antigo",
+   "timbre": "Viola em notas curtas"
+  },
+  "mandacaru": {
+   "numero": 4,
+   "nome": "Monstro de Mandacaru",
+   "subtitulo": "O Guardião do Deserto",
+   "fase": 12,
+   "jogavel": false,
+   "logica": "Ondas de raízes, espinhos em leque e núcleo exposto.",
+   "recompensa": "Semente guardiã",
+   "timbre": "Couro grave e ganzá"
+  },
+  "rei_corvos": {
+   "numero": 5,
+   "nome": "Rei dos Corvos",
+   "subtitulo": "O Senhor das Sombras",
+   "fase": 14,
+   "jogavel": false,
+   "logica": "Mergulho, rajada de penas e poleiros quebráveis.",
+   "recompensa": "Pena de vigia",
+   "timbre": "Fole entrecortado e asas"
+  },
+  "santa": {
+   "numero": 6,
+   "nome": "Santa da Serra",
+   "subtitulo": "A Luz da Montanha",
+   "fase": 17,
+   "jogavel": true,
+   "logica": "Prova de proteção: desviar fachos e alinhar refletores desfaz o eclipse sem feri-la.",
+   "recompensa": "Espelho solar",
+   "timbre": "Sinos e harmônicos de viola",
+   "marcas": 6
+  },
+  "deserto": {
+   "numero": 7,
+   "nome": "Chefe do Deserto",
+   "subtitulo": "O Fim do Sertão",
+   "fase": 20,
+   "jogavel": true,
+   "logica": "Disparos cruzados, vento e bloqueio das travas; desarmá-lo ao reabrir os canais.",
+   "recompensa": "Carta restaurada",
+   "timbre": "Sanfona, rabeca e percussão em diálogo",
+   "marcas": 6
+  }
+ }
+}

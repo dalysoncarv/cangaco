@@ -1,0 +1,22 @@
+# 16B · Salão do Bigode — duelo com Sebastião
+id 16B
+nome Salão do Bigode
+tam 40 23
+musica fase16
+ambiente vale
+tom #f4dcd4
+entrada inicio 2.4 18 1
+saida esquerda 16A volta
+b 0 18 40 5
+b 0 0 40 3
+b 0 3 2 11
+b 38 3 2 15
+p 7 15 4
+p 24 15 4
+deco lustre 11 3 pendura
+e luz 11 5.4 cor=#FFC070 raio=1.4 tremula=sim
+deco lustre 27 3 pendura
+e luz 27 5.4 cor=#FFC070 raio=1.4 tremula=sim
+deco retrato_bigode 19 13 z=-1
+e caminhao 34.4 18
+e sebastiao 24 18 direita=30

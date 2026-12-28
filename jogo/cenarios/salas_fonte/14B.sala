@@ -1,0 +1,31 @@
+# 14B · Passagem Fechada — quarta barricada
+id 14B
+nome Passagem Fechada
+tam 82 23
+musica fase14
+ambiente vento_sertao
+tom #fff0e0
+entrada inicio 1.4 18 1
+entrada vela 36 18 1
+entrada volta 79 18 -1
+saida esquerda 14A volta
+saida direita 15A inicio 0 40 a14
+b 0 18 10 5
+b 10 15 6 8
+b 16 12 6 11
+b 26 15 5 8
+b 31 18 51 5
+b 22 22 4 1
+e espinhos 22 22 largura=4
+b 46 15 4 3
+b 59 15 4 3
+p 52 12 5
+deco mandacaru_b 5 18
+deco pedra 13 15
+deco caveira_boi 28.4 15
+deco arbusto 48 15
+deco pedra 61 15
+deco mandacaru_a 80 18
+e vilao 19 12 especie=dinamite
+e descanso 36 18 entrada=vela
+e arena 40 18 marca=a14 ondas=dinamite,pistoleiro|atirador,espingarda|escudo,dinamite|dinamite,pistoleiro,atirador

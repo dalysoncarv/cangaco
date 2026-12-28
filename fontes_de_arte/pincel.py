@@ -1,4 +1,4 @@
-"""Pincel de pixels de Cangaço Celeste.
+"""Pincel de pixels de Cangaço.
 Rasteriza sem suavização, sempre na grade. Todas as figuras do jogo saem daqui."""
 import json, math, os
 import numpy as np

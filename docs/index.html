@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cangaço, o jogo</title>
+<meta name="description" content="Aventura em pixel art no sertão: 20 fases, 6 chefes e uma vila onde o forró não acaba. De graça para Windows.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Cangaço: a bomba secou, Severino foi atrás da água">
+<meta property="og:description" content="20 fases de sertão em pixel art, 6 chefes e forró original. Baixe de graça para Windows.">
+<meta property="og:url" content="https://dalysoncarv.github.io/cangaco/">
+<meta property="og:image" content="https://dalysoncarv.github.io/cangaco/compartilhar.png">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1d0f33">
+<link rel="icon" href="icone.png">
+<link rel="preload" href="arte/cordel_negrito.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<a class="pula" href="#fases">Ir para o conteúdo</a>
+<header id="topo">
+  <canvas id="cena" aria-hidden="true"></canvas>
+  <nav aria-label="Partes da página"><a href="#fases">Fases</a><a href="#chefes">Chefes</a><a href="#forro">Forró</a><a href="#controles">Controles</a><a href="#baixar">Baixar</a></nav>
+  <div class="abre">
+    <h1><img src="arte/logo.png" width="356" height="178" alt="Cangaço"></h1>
+    <p class="lema">A bomba secou.<br>Severino foi atrás da água.</p>
+    <p class="acoes"><a class="bt" href="https://github.com/dalysoncarv/cangaco/releases/latest/download/Cangaco_Windows.zip">Baixar para Windows</a> <a class="bt claro" href="#trailer">Ver o trailer</a></p>
+    <p class="nota">De graça. 136 MB, Windows 10 ou 11.</p>
+  </div>
+  <p class="placa" id="placa" aria-hidden="true"></p>
+  <p class="dica">Setas para andar, espaço para pular</p>
+  <div class="toque" aria-hidden="true"><button type="button" tabindex="-1" data-t="e">◄</button><button type="button" tabindex="-1" data-t="d">►</button><button type="button" tabindex="-1" data-t="p">Pular</button></div>
+</header>
+<main>
+<section id="trailer" class="terra">
+  <div class="largo">
+    <video id="filme" controls preload="none" playsinline poster="fases/trailer.webp" width="1280" height="720" src="video/trailer.mp4" aria-label="Trailer de Cangaço, 47 segundos, só com música"></video>
+    <div class="livreto"><h2>A peleja de Severino contra a seca</h2><p>Severino foi à bomba<br>buscar água pra beber;<br>a bomba cuspiu poeira<br>e ele foi atrás de ver.<br>Quem raspou o nome da água<br>não deixou ninguém saber.</p><p>No meio da contradança<br>chegou um tal de Bigode,<br>levou Maria Bonita<br>num caminhão, como pode?<br>Severino foi de trem:<br>quem ama não se acomode.</p><p>Na mina estão os três nomes<br>que mandaram apagar.<br>O Senhor lá do Deserto<br>não quer ver rio passar.<br>Quem chegar ao fim da história<br>põe a água no lugar.</p></div>
+  </div>
+</section>
+<section id="fases" class="muro">
+  <div class="largo">
+    <h2>Vinte fases no varal</h2>
+    <p class="intro">Puxe um folheto para ver a fase rodando.</p>
+    <ul class="corda i"><li class="pintura"><h3>Ato I: A bomba seca</h3><p>Severino sai de casa com uma lata vazia. A vila, o sino e o açude dizem que tem coisa errada debaixo do chão.</p></li>
+     <li><a class="folheto" href="video/fase01.mp4" data-capa="fases/01.webp" data-rotulo="Fase 1" data-texto="A bomba do terreiro cospe poeira. Severino aprende a pular, a correr e a se pendurar no lenço."><span class="num">1</span><img src="arte/mapa/01.png" width="184" height="104" alt="" loading="lazy"><b>O Sertão Esquecido</b></a></li><li><a class="folheto" href="video/fase02.mp4" data-capa="fases/02.webp" data-rotulo="Fase 2" data-texto="Telha solta canta antes de cair. Lá em cima do telhado da feira está a matriz que Zé Pequeno perdeu."><span class="num">2</span><img src="arte/mapa/02.png" width="184" height="104" alt="" loading="lazy"><b>Vila do Sertão</b></a></li><li><a class="folheto" href="video/fase03.mp4" data-capa="fases/03.webp" data-rotulo="Fase 3" data-texto="Sombra no chão é aviso de mergulho. No fim do vento contra, o Coronel de Ferro guarda o açude."><span class="num">3</span><img src="arte/mapa/03.png" width="184" height="104" alt="" loading="lazy"><b>Vale dos Corvos</b></a></li></ul>
+    <ul class="corda ii"><li class="pintura"><h3>Ato II: A travessia</h3><p>Caverna, gelo, cemitério, fortaleza e deserto. Cada lugar tem um jeito novo de derrubar você, e um de levantar.</p></li>
+     <li><a class="folheto" href="video/fase04.mp4" data-capa="fases/04.webp" data-rotulo="Fase 4" data-texto="Cristal grande, luz pouca. O caju devolve o dash no ar e a zabumba joga Severino para cima."><span class="num">4</span><img src="arte/mapa/04.png" width="184" height="104" alt="" loading="lazy"><b>Caverna das Almas</b></a></li><li><a class="folheto" href="video/fase05.mp4" data-capa="fases/05.webp" data-rotulo="Fase 5" data-texto="Aurora no céu e neve no sertão. É aqui que Maria Bonita entrega a Luger."><span class="num">5</span><img src="arte/mapa/05.png" width="184" height="104" alt="" loading="lazy"><b>Serra Congelada</b></a></li><li><a class="folheto" href="video/fase06.mp4" data-capa="fases/06.webp" data-rotulo="Fase 6" data-texto="Lua verde, lápide torta e alma que atira. As velas mostram por onde ir."><span class="num">6</span><img src="arte/mapa/06.png" width="184" height="104" alt="" loading="lazy"><b>Cemitério Antigo</b></a></li><li><a class="folheto" href="video/fase07.mp4" data-capa="fases/07.webp" data-rotulo="Fase 7" data-texto="Bandeira, fumaça e muita sentinela. A pressa aqui custa caro."><span class="num">7</span><img src="arte/mapa/07.png" width="184" height="104" alt="" loading="lazy"><b>Fortaleza Vermelha</b></a></li><li><a class="folheto" href="video/fase08.mp4" data-capa="fases/08.webp" data-rotulo="Fase 8" data-texto="Um sol do tamanho do mundo. No fim da areia, o Chefe do Deserto espera com dois revólveres."><span class="num">8</span><img src="arte/mapa/08.png" width="184" height="104" alt="" loading="lazy"><b>Deserto Ardente</b></a></li><li><a class="folheto" href="video/fase09.mp4" data-capa="fases/09.webp" data-rotulo="Fase 9" data-texto="Igrejas que flutuam e ruínas cor de vinho. O rei daqui é um mandacaru."><span class="num">9</span><img src="arte/mapa/09.png" width="184" height="104" alt="" loading="lazy"><b>Cidade Perdida</b></a></li><li><a class="folheto" href="video/fase10.mp4" data-capa="fases/10.webp" data-rotulo="Fase 10" data-texto="A Vila do Forró Sem Fim. Ninguém atira em você. Fique parado e dance."><span class="num">10</span><img src="arte/mapa/10.png" width="184" height="104" alt="" loading="lazy"><b>O Último Refúgio</b></a></li></ul>
+    <ul class="corda iii"><li class="pintura"><h3>Ato III: O rapto</h3><p>No meio da dança para um caminhão com grade na carroceria. Sebastião do Bigode Grosso leva Maria Bonita, e Severino vai atrás.</p></li>
+     <li><a class="folheto" href="video/fase11.mp4" data-capa="fases/11.webp" data-rotulo="Fase 11" data-texto="A sanfona para no meio da música. O bando do Bigode chegou na praça."><span class="num">11</span><img src="arte/mapa/11.png" width="184" height="104" alt="" loading="lazy"><b>A Noite do Rapto</b></a></li><li><a class="folheto" href="video/fase12.mp4" data-capa="fases/12.webp" data-rotulo="Fase 12" data-texto="Capanga atrás de pedra, capanga em cima de pedra e capanga de escudo. Escudo quebra, se você teimar."><span class="num">12</span><img src="arte/mapa/12.png" width="184" height="104" alt="" loading="lazy"><b>Estrada da Caatinga</b></a></li><li><a class="folheto" href="video/fase13.mp4" data-capa="fases/13.webp" data-rotulo="Fase 13" data-texto="O caminhão embarcou no trem. A briga é no teto dos vagões, com o mato correndo lá embaixo."><span class="num">13</span><img src="arte/mapa/13.png" width="184" height="104" alt="" loading="lazy"><b>O Trem do Algodão</b></a></li><li><a class="folheto" href="video/fase14.mp4" data-capa="fases/14.webp" data-rotulo="Fase 14" data-texto="Uma passagem só, e o bando dos dois lados. Dinamite volta: bata nela com o lenço."><span class="num">14</span><img src="arte/mapa/14.png" width="184" height="104" alt="" loading="lazy"><b>Garganta dos Rifles</b></a></li><li><a class="folheto" href="video/fase15.mp4" data-capa="fases/15.webp" data-rotulo="Fase 15" data-texto="Holofote varrendo o pasto. Quem fica na luz chama o bando inteiro."><span class="num">15</span><img src="arte/mapa/15.png" width="184" height="104" alt="" loading="lazy"><b>Fazenda Bigode Grosso</b></a></li><li><a class="folheto" href="video/fase16.mp4" data-capa="fases/16.webp" data-rotulo="Fase 16" data-texto="Cortina vermelha, lustre e retrato do dono em toda parede. O dono também está."><span class="num">16</span><img src="arte/mapa/16.png" width="184" height="104" alt="" loading="lazy"><b>O Casarão</b></a></li></ul>
+    <ul class="corda iv"><li class="pintura"><h3>Ato IV: A volta da água</h3><p>Três nomes raspados, três comportas e um homem que não quer ver rio passando.</p></li>
+     <li><a class="folheto" href="video/fase17.mp4" data-capa="fases/17.webp" data-rotulo="Fase 17" data-texto="Os degraus de luz piscam antes de sumir. Lá em cima, a Santa da Serra tem uma prova para você."><span class="num">17</span><img src="arte/mapa/17.png" width="184" height="104" alt="" loading="lazy"><b>Montanha Solitária</b></a></li><li><a class="folheto" href="video/fase18.mp4" data-capa="fases/18.webp" data-rotulo="Fase 18" data-texto="Suba no carrinho, pule as estacas e ache as três matrizes no escuro."><span class="num">18</span><img src="arte/mapa/18.png" width="184" height="104" alt="" loading="lazy"><b>A Mina Escondida</b></a></li><li><a class="folheto" href="video/fase19.mp4" data-capa="fases/19.webp" data-rotulo="Fase 19" data-texto="Sete andares de elevador e tiroteio, até o farol que chama as vilas."><span class="num">19</span><img src="arte/mapa/19.png" width="184" height="104" alt="" loading="lazy"><b>A Torre do Cangaceiro</b></a></li><li><a class="folheto" href="video/fase20.mp4" data-capa="fases/20.webp" data-rotulo="Fase 20" data-texto="Três arcos, três comportas e o Senhor do Deserto. Depois dele, o que você veio buscar."><span class="num">20</span><img src="arte/mapa/20.png" width="184" height="104" alt="" loading="lazy"><b>O Horizonte Final</b></a></li></ul>
+  </div>
+</section>
+<section id="jogo" class="praca">
+  <div class="largo">
+    <h2>A televisão da praça</h2>
+    <div class="tv"><div class="tela" id="tela" role="tabpanel" aria-labelledby="canal01"><video id="canal" muted loop playsinline preload="none" poster="fases/01.webp" width="1280" height="720" src="video/fase01.mp4"></video><button type="button" class="pausa" id="pausa" aria-label="Pausar o vídeo">Pausar</button></div>
+      <div class="canais" role="tablist" aria-label="Canais"><button type="button" role="tab" id="canal01" aria-controls="tela" aria-selected="true" data-video="video/fase01.mp4" data-capa="fases/01.webp"><b>Lenço que puxa</b><span>Mire na argola de latão e o lenço leva Severino até lá. De perto, vira chicotada.</span></button>
+      <button type="button" role="tab" id="canal12" aria-controls="tela" aria-selected="false" tabindex="-1" data-video="video/fase12.mp4" data-capa="fases/12.webp"><b>Escudo que quebra</b><span>A tábua racha a cada tiro. No sexto, quebra. O lenço resolve de uma vez.</span></button>
+      <button type="button" role="tab" id="canal13" aria-controls="tela" aria-selected="false" tabindex="-1" data-video="video/fase13.mp4" data-capa="fases/13.webp"><b>Briga no trem</b><span>Pule de vagão em vagão com o bando atirando do teto.</span></button>
+      <button type="button" role="tab" id="canal15" aria-controls="tela" aria-selected="false" tabindex="-1" data-video="video/fase15.mp4" data-capa="fases/15.webp"><b>Holofotes</b><span>Passe no escuro. A luz achou você, o bando também achou.</span></button>
+      <button type="button" role="tab" id="canal18" aria-controls="tela" aria-selected="false" tabindex="-1" data-video="video/fase18.mp4" data-capa="fases/18.webp"><b>Carrinho da mina</b><span>Suba, segure o chapéu e pule as estacas.</span></button>
+      <button type="button" role="tab" id="canal19" aria-controls="tela" aria-selected="false" tabindex="-1" data-video="video/fase19.mp4" data-capa="fases/19.webp"><b>Elevadores</b><span>Sete andares de torre, com guarda em cada um.</span></button>
+      </div></div>
+  </div>
+</section>
+<section id="chefes" class="taipa">
+  <div class="largo">
+    <h2>Seis nomes para não esquecer</h2>
+    <ul class="cartazes">
+    <li><a class="cartaz" href="video/coronel.mp4" data-capa="fases/coronel.webp" data-rotulo="Chefe da fase 3" data-texto="Capa vermelha, fuzil comprido. Atira de trás da trincheira e só abre a guarda depois."><span class="topo">Procurado</span><span class="boneco" style="background-image:url(arte/chefe_coronel.png)"></span><b>Coronel de Ferro</b><span class="txt">Capa vermelha, fuzil comprido. Atira de trás da trincheira e só abre a guarda depois.</span></a></li>
+    <li><a class="cartaz" href="video/deserto.mp4" data-capa="fases/deserto.webp" data-rotulo="Chefe da fase 8" data-texto="Dois revólveres e um chapéu que faz sombra em meia fase."><span class="topo">Procurado</span><span class="boneco" style="background-image:url(arte/chefe_deserto.png)"></span><b>Chefe do Deserto</b><span class="txt">Dois revólveres e um chapéu que faz sombra em meia fase.</span></a></li>
+    <li><a class="cartaz" href="video/mandacaru.mp4" data-capa="fases/mandacaru.webp" data-rotulo="Chefe da fase 9" data-texto="Coroa na cabeça, espinho no resto. Cuidado com o chão."><span class="topo">Procurado</span><span class="boneco" style="background-image:url(arte/chefe_mandacaru.png)"></span><b>Mandacaru-Rei</b><span class="txt">Coroa na cabeça, espinho no resto. Cuidado com o chão.</span></a></li>
+    <li><a class="cartaz" href="video/sebastiao.mp4" data-capa="fases/sebastiao.webp" data-rotulo="Chefe da fase 16" data-texto="Raptou Maria Bonita no meio do forró. Quando aperta, grita pelos capangas."><span class="topo">Procurado</span><span class="boneco" style="background-image:url(arte/chefe_sebastiao.png)"></span><b>Sebastião do Bigode Grosso</b><span class="txt">Raptou Maria Bonita no meio do forró. Quando aperta, grita pelos capangas.</span></a></li>
+    <li><a class="cartaz santinho" href="video/santa.mp4" data-capa="fases/santa.webp" data-rotulo="Prova da fase 17" data-texto="Com ela não se briga. Acenda os três espelhos ao mesmo tempo e o sol volta."><span class="topo">Milagrosa</span><span class="boneco" style="background-image:url(arte/chefe_santa.png)"></span><b>Santa da Serra</b><span class="txt">Com ela não se briga. Acenda os três espelhos ao mesmo tempo e o sol volta.</span></a></li>
+    <li><a class="cartaz" href="video/senhor.mp4" data-capa="fases/senhor.webp" data-rotulo="Chefe da fase 20" data-texto="Fechou os três rios. Embaixo da caveira de boi tem alguém."><span class="topo">Procurado</span><span class="boneco" style="background-image:url(arte/chefe_senhor.png)"></span><b>Senhor do Deserto</b><span class="txt">Fechou os três rios. Embaixo da caveira de boi tem alguém.</span></a></li></ul>
+  </div>
+</section>
+<section id="gente" class="noite">
+  <div class="largo">
+    <h2>Gente da vila</h2>
+    <ul class="falas">
+    <li><img src="arte/retratos/maria.png" width="96" height="96" alt="" loading="lazy"><div><b>Maria Bonita</b><p>Bica seca com vigia. Me diga se isso tem sentido.</p></div></li>
+    <li><img src="arte/retratos/antonio.png" width="96" height="96" alt="" loading="lazy"><div><b>Seu Antônio</b><p>Olhe onde pisa, menino. Essa pedrinha aí é a casa do Zé.</p></div></li>
+    <li><img src="arte/retratos/ze.png" width="96" height="96" alt="" loading="lazy"><div><b>Zé Pequeno</b><p>Juro que subi só pra buscar a pipa. O telhado é que resolveu descer comigo.</p></div></li>
+    <li><img src="arte/retratos/celina.png" width="96" height="96" alt="" loading="lazy"><div><b>Dona Celina</b><p>Tem água passando por nós sem pedir licença.</p></div></li>
+    <li><img src="arte/retratos/padre.png" width="96" height="96" alt="" loading="lazy"><div><b>Padre Cícero</b><p>Levaram o badalo na noite em que fecharam a bica.</p></div></li>
+    <li><img src="arte/retratos/ronaldo.png" width="96" height="96" alt="" loading="lazy"><div><b>Ronaldo do Mel</b><p>Antigamente eu pagava a travessia com um vidro de mel. Hoje querem cobrar até a volta do vidro vazio.</p></div></li></ul>
+  </div>
+</section>
+<section id="forro">
+  <canvas id="palco" aria-hidden="true"></canvas>
+  <div class="largo">
+    <h2>O forró não acaba</h2>
+    <p class="intro">Na fase 10 ninguém briga. São três forrós feitos para o jogo, em 8 bits. Escolha um e a vila dança.</p>
+    <div class="discos"><button type="button" data-som="som/forro_1.m4a" data-bpm="146" aria-pressed="false">Coração de Neon</button><button type="button" data-som="som/forro_2.m4a" data-bpm="122" aria-pressed="false">Saudade de Lata</button><button type="button" data-som="som/forro_3.m4a" data-bpm="164" aria-pressed="false">Poeira no Salão</button></div>
+    <p id="tocando" class="nota" aria-live="polite"></p>
+  </div>
+</section>
+<section id="controles" class="papel">
+  <div class="largo dois">
+    <div>
+      <h2>Teclado ou controle</h2>
+      <table><thead><tr><th scope="col">Ação</th><th scope="col">Teclado</th><th scope="col">Controle</th></tr></thead><tbody><tr><th scope="row">Andar e mirar</th><td><kbd>A</kbd> <kbd>D</kbd> <kbd>W</kbd> <kbd>S</kbd> ou setas</td><td>analógico ou direcional</td></tr><tr><th scope="row">Pular</th><td><kbd>Espaço</kbd></td><td><kbd>A</kbd></td></tr><tr><th scope="row">Dash</th><td><kbd>Shift</kbd></td><td><kbd>X</kbd></td></tr><tr><th scope="row">Lenço</th><td><kbd>J</kbd></td><td><kbd>RT</kbd></td></tr><tr><th scope="row">Atirar</th><td><kbd>K</kbd> ou clique</td><td><kbd>RB</kbd></td></tr><tr><th scope="row">Conversar</th><td><kbd>E</kbd></td><td><kbd>Y</kbd></td></tr><tr><th scope="row">Pausar</th><td><kbd>Esc</kbd></td><td><kbd>Menu</kbd></td></tr></tbody></table>
+      <p>Dá para trocar tudo nas configurações.</p>
+    </div>
+    <div>
+      <h2>Do seu jeito</h2>
+      <p>O modo <b>Assistida</b> corta o dano pela metade e perdoa pulo atrasado. Na aba <b>Conforto</b> você acalma a câmera, diminui a tremida, aumenta a letra das falas e reduz o movimento.</p>
+      <h2>O que precisa</h2>
+      <p>Windows 10 ou 11 de 64 bits e placa de vídeo com OpenGL 3.3. Joga sem internet, sem conta e sem instalar.</p>
+    </div>
+  </div>
+</section>
+<section id="baixar">
+  <canvas id="verde" aria-hidden="true"></canvas>
+  <div class="largo">
+    <h2>Vá buscar essa água</h2>
+    <p class="acoes"><a class="bt grande" href="https://github.com/dalysoncarv/cangaco/releases/latest/download/Cangaco_Windows.zip">Baixar Cangaço 1.0</a></p>
+    <p class="nota">De graça. ZIP de 136 MB para Windows 10 ou 11.</p>
+  </div>
+</section>
+<section class="chao">
+  <div class="largo dois">
+    <div><h2>Como abrir</h2>
+      <ol><li>Extraia a pasta inteira do ZIP.</li><li>Abra <b>Cangaco.exe</b>.</li><li>Se o Windows mostrar um aviso azul, clique em <b>Mais informações</b> e depois em <b>Executar assim mesmo</b>. Ele aparece porque o jogo não tem assinatura digital paga.</li></ol></div>
+    <div><h2>Para conferir</h2>
+      <p>O código do jogo está aberto para leitura <a href="https://github.com/dalysoncarv/cangaco">no GitHub</a>. Se quiser ter certeza de que o ZIP chegou inteiro, compare o SHA-256:</p>
+      <p class="soma">7743a32c43f64f8867a1bdac872b491417d03f70c8b33d5b1740adb6338d6ad6</p></div>
+  </div>
+</section>
+</main>
+<footer><div class="largo"><p>Cangaço é uma fábula. As falas e os encontros são inventados.</p><p>Desenhos, músicas, textos e código: todos os direitos reservados. Feito com <a href="https://godotengine.org">Godot Engine</a>, que usa a licença MIT.</p></div></footer>
+<dialog id="folha" aria-labelledby="folha-nome"><form method="dialog"><button class="fecha" aria-label="Fechar">Fechar</button></form>
+  <video id="folha-video" muted loop playsinline controls width="1280" height="720"></video>
+  <div class="ficha"><p id="folha-rotulo"></p><h2 id="folha-nome"></h2><p id="folha-texto"></p><p class="vira"><button type="button" id="antes">Anterior</button><button type="button" id="depois">Próximo</button></p></div>
+</dialog>
+<audio id="radio" loop preload="none"></audio>
+<script src="site.js"></script>
+</body>
+</html>

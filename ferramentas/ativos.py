@@ -1,7 +1,7 @@
-"""Gera docs/ativos.csv: caminho, autoria, origem, licença, modificações e crédito de cada recurso do jogo."""
+"""Gera documentos/ativos.csv: caminho, autoria, origem, licença, modificações e crédito de cada recurso do jogo."""
 import csv, os
 raiz = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")); J = os.path.join(raiz, "jogo")
-AUT = "Claude (Anthropic), a pedido da autoria do projeto"; LIC = "A definir pela autoria do projeto (conteúdo próprio)"; CRED = "Cangaço Celeste"
+AUT = "Claude (Anthropic), a pedido da autoria do projeto"; LIC = "A definir pela autoria do projeto (conteúdo próprio)"; CRED = "Cangaço"
 # prefixo do caminho -> programa que gera o arquivo
 def fontes():
     r = {}
@@ -31,7 +31,7 @@ for d, ds, fs in os.walk(J):
             linhas.append(["jogo/" + c, AUT, origem(c, ext), LIC, MOD[ext], CRED])
 for f in sorted(os.listdir(os.path.join(raiz, "referencias"))):
     linhas.append(["referencias/" + f, "Fornecido pela autoria do projeto", "Anexo do pedido; só referência de direção de arte", "Não verificada; não faz parte do jogo distribuído", "Nenhuma", ""])
-linhas.append(["(motor) CangacoCeleste.exe", "Juan Linietsky, Ariel Manzur e colaboradores", "Godot Engine 4.8 estável, modelo de exportação oficial", "MIT", "Ícone e dados de versão", "licencas/GODOT_LICENSE.txt"])
-with open(os.path.join(raiz, "docs", "ativos.csv"), "w", encoding="utf-8-sig", newline="") as s:
+linhas.append(["(motor) Cangaco.exe", "Juan Linietsky, Ariel Manzur e colaboradores", "Godot Engine 4.8 estável, modelo de exportação oficial", "MIT", "Ícone e dados de versão", "licencas/GODOT_LICENSE.txt"])
+with open(os.path.join(raiz, "documentos", "ativos.csv"), "w", encoding="utf-8-sig", newline="") as s:
     w = csv.writer(s, delimiter=";"); w.writerow(["caminho", "autoria", "origem", "licença", "modificações", "crédito"]); w.writerows(linhas)
 print(len(linhas), "ativos;", sum("(ver pasta)" in l[2] for l in linhas), "sem programa identificado")

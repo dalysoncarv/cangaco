@@ -3,7 +3,7 @@ CANGAÇO 1.0 · LICENÇAS E ORIGENS
 Conteúdo do jogo
   Desenhos, animações, letras, cenários, músicas, efeitos, vozes sintetizadas,
   falas e código foram criados para este projeto. A lista completa, arquivo por
-  arquivo, está em docs/ativos.csv no pacote de fontes.
+  arquivo, está em documentos/ativos.csv no pacote de fontes.
   A licença de distribuição do conteúdo ainda não foi escolhida pela autoria do
   projeto. Até lá, considere todos os direitos reservados.
 

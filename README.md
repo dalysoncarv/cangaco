@@ -2,7 +2,9 @@
 
 Aventura de plataforma em pixel art no sertão fantástico. Severino sai atrás de uma lata d'água e acaba devolvendo três rios ao mapa.
 
-![Tela de título](docs/imagens/titulo.png)
+**[Site do jogo](https://dalysoncarv.github.io/cangaco/)** · **[Baixar para Windows](https://github.com/dalysoncarv/cangaco/releases/latest/download/Cangaco_Windows.zip)**
+
+![Tela de título](documentos/imagens/titulo.png)
 
 - **20 fases**, da Laje das Cabras ao sertão verde, com história completa e final
 - **6 chefes**: Coronel de Ferro, Chefe do Deserto, Mandacaru-Rei, Sebastião do Bigode Grosso, Santa da Serra e o Senhor do Deserto
@@ -13,13 +15,13 @@ Aventura de plataforma em pixel art no sertão fantástico. Severino sai atrás 
 
 | | |
 |---|---|
-| ![Sertão](docs/imagens/sertao.png) | ![Vila](docs/imagens/vila.png) |
-| ![Trem](docs/imagens/trem.png) | ![Santa da Serra](docs/imagens/santa.png) |
-| ![Senhor do Deserto](docs/imagens/senhor.png) | ![Epílogo](docs/imagens/epilogo.png) |
+| ![Sertão](documentos/imagens/sertao.png) | ![Vila](documentos/imagens/vila.png) |
+| ![Trem](documentos/imagens/trem.png) | ![Santa da Serra](documentos/imagens/santa.png) |
+| ![Senhor do Deserto](documentos/imagens/senhor.png) | ![Epílogo](documentos/imagens/epilogo.png) |
 
 ## Jogar
 
-Baixe `Cangaco_1.0_Windows.zip` em **Releases**, extraia a pasta inteira e abra `Cangaco.exe`. Windows 10 ou 11 de 64 bits, placa de vídeo com OpenGL 3.3, sem instalação e sem internet. O executável não tem assinatura digital, então o SmartScreen pode avisar na primeira vez.
+Baixe `Cangaco_Windows.zip` no [site](https://dalysoncarv.github.io/cangaco/) ou em **Releases**, extraia a pasta inteira e abra `Cangaco.exe`. Windows 10 ou 11 de 64 bits, placa de vídeo com OpenGL 3.3, sem instalação e sem internet. O executável não tem assinatura digital, então o SmartScreen pode avisar na primeira vez.
 
 | Ação | Teclado | Controle |
 |---|---|---|
@@ -52,7 +54,8 @@ godot --headless --path jogo --fixed-fps 60 --script res://testes/executar.gd
 | `jogo/` | o projeto do Godot; as salas são texto em `cenarios/salas_fonte` |
 | `fontes_de_arte/`, `fontes_de_audio/` | o código que desenha as imagens e sintetiza os sons |
 | `ferramentas/` | scripts de arte, som e construção |
-| `docs/` | estado do projeto e registros de teste |
+| `docs/` | o site do jogo, publicado pelo GitHub Pages |
+| `documentos/` | estado do projeto e registros de teste |
 
 ## Licença
 

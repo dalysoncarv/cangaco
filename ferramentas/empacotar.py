@@ -7,11 +7,11 @@ def junta(zip_, base, dentro, pula_pasta=(), pula_ext=()):
         for f in sorted(fs):
             if f.endswith(tuple(pula_ext)) if pula_ext else False: continue
             c = os.path.join(d, f); zip_.write(c, os.path.join(dentro, os.path.relpath(c, base)))
-w = os.path.join(b, f"CangacoCeleste_{v}_Windows_x64.zip")
-with zipfile.ZipFile(w, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as z: junta(z, os.path.join(b, "windows"), f"CangacoCeleste_{v}")
-f = os.path.join(b, f"CangacoCeleste_{v}_Fontes.zip"); r = f"CangacoCeleste_{v}_Fontes"
+w = os.path.join(b, f"Cangaco_{v}_Windows_x64.zip")
+with zipfile.ZipFile(w, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as z: junta(z, os.path.join(b, "windows"), f"Cangaco_{v}")
+f = os.path.join(b, f"Cangaco_{v}_Fontes.zip"); r = f"Cangaco_{v}_Fontes"
 with zipfile.ZipFile(f, "w", zipfile.ZIP_DEFLATED, compresslevel=9) as z:
-    for p in ("jogo", "fontes_de_arte", "fontes_de_audio", "docs", "licencas", "referencias"):
+    for p in ("jogo", "fontes_de_arte", "fontes_de_audio", "documentos", "docs", "licencas", "referencias"):
         junta(z, os.path.join(raiz, p), os.path.join(r, p), pula_pasta=(".godot", "__pycache__", ".git"), pula_ext=(".pyc", ".tmp"))
     for a in ("construir.ps1", "validar_exe.ps1", "empacotar.py", "licencas.gd", "ativos.py", "folha.py", "rotas.sh"):
         c = os.path.join(raiz, "ferramentas", a)

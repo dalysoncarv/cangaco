@@ -1,9 +1,9 @@
-CANGAÇO CELESTE
+CANGAÇO
 Versão 1.0 · O sertão verde
 
 COMO JOGAR
   1. Extraia a pasta inteira do ZIP. O jogo precisa dos arquivos lado a lado.
-  2. Abra CangacoCeleste.exe.
+  2. Abra Cangaco.exe.
   O executável não tem assinatura digital, então o Windows pode mostrar um aviso
   do SmartScreen na primeira abertura.
 

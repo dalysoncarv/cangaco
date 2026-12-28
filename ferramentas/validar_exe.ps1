@@ -57,10 +57,10 @@ public static class Som {
 [void][Jan]::SetProcessDPIAware()
 $dados = Join-Path $env:APPDATA "CangacoCeleste"; $save = Join-Path $dados "saves\partida.json"; $pref = Join-Path $dados "settings.cfg"
 New-Item -ItemType Directory -Force $Pasta, $Saida | Out-Null
-$exe = Get-ChildItem $Pasta -Recurse -Filter CangacoCeleste.exe | Select-Object -First 1
+$exe = Get-ChildItem $Pasta -Recurse -Filter Cangaco.exe | Select-Object -First 1
 if (-not $exe) {
-    Expand-Archive (Join-Path $raiz "build\CangacoCeleste_0.1_Windows_x64.zip") $Pasta
-    $exe = Get-ChildItem $Pasta -Recurse -Filter CangacoCeleste.exe | Select-Object -First 1
+    Expand-Archive (Join-Path $raiz "build\Cangaco_0.1_Windows_x64.zip") $Pasta
+    $exe = Get-ChildItem $Pasta -Recurse -Filter Cangaco.exe | Select-Object -First 1
 }
 function Open-Game([string[]]$a = @("--print-fps")) {
     $script:p = Start-Process $exe.FullName -ArgumentList $a -WorkingDirectory $exe.DirectoryName -PassThru -RedirectStandardOutput "$Saida\saida.txt" -RedirectStandardError "$Saida\erros.txt"

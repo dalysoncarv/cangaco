@@ -1,4 +1,4 @@
-# Cangaço Celeste · estado do projeto
+# Cangaço · estado do projeto
 
 **Versão:** 1.0.0, “O sertão verde”
 **Data:** 27/12/2026

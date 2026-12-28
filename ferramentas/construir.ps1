@@ -1,5 +1,5 @@
 ﻿<#
-Constrói Cangaço Celeste para Windows x64: confere o editor, importa, testa, exporta e empacota. Para na primeira falha.
+Constrói Cangaço para Windows x64: confere o editor, importa, testa, exporta e empacota. Para na primeira falha.
 Uso:  powershell -ExecutionPolicy Bypass -File ferramentas\construir.ps1 [-Godot C:\caminho\Godot.exe] [-Completo] [-SemPacotes]
   -Completo   também roda a partida inteira automática e a comparação 30/60/120 FPS
 #>
@@ -73,13 +73,13 @@ if ($Completo) {
 }
 
 # 3. exportação
-$exe = Join-Path $destino "CangacoCeleste.exe"
+$exe = Join-Path $destino "Cangaco.exe"
 Invoke-Step "exportar" @("--headless", "--path", $j, "--export-release", '"Windows Desktop"', ('"{0}"' -f $exe)) | Out-Null
 $pck = [IO.Path]::ChangeExtension($exe, ".pck")
 foreach ($a in $exe, $pck) { if (-not (Test-Path $a) -or (Get-Item $a).Length -lt 1MB) { Stop-Build "arquivo exportado ausente ou pequeno: $a" } }
 New-Item -ItemType Directory -Force (Join-Path $destino "licencas") | Out-Null
 Copy-Item (Join-Path $raiz "licencas\*") (Join-Path $destino "licencas") -Force
-Copy-Item (Join-Path $raiz "docs\LEIA-ME.txt") $destino -Force
+Copy-Item (Join-Path $raiz "documentos\LEIA-ME.txt") $destino -Force
 Get-ChildItem $destino -File | ForEach-Object { "{0,-28} {1,8:N1} MB" -f $_.Name, ($_.Length / 1MB) } | Write-Host
 
 # 4. pacotes
